@@ -1,0 +1,1413 @@
+{"time":"2026-11-08T16:49:46.722Z","node":"NODE1","message":"Nhiet do ngoai 2-8 do C"}
+{"time":"2026-11-08T16:59:17.958Z","node":"NODE1","message":"Nhiet do ngoai 2-8 do C"}
+{"time":"2026-11-08T17:12:28.310Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-08T17:12:28.513Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-08T17:12:30.706Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-08T17:12:32.716Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-08T17:12:35.127Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-08T17:12:37.009Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-08T17:12:37.013Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-08T17:22:52.705Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-08T17:22:52.845Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-08T17:23:42.893Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-08T17:23:45.549Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-08T17:23:47.557Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-11T15:55:47.271Z","node":"NODE1","message":"Nhiet do ngoai 2-8 do C"}
+{"time":"2026-11-11T15:56:37.569Z","node":"NODE1","message":"Nhiet do ngoai 2-8 do C"}
+{"time":"2026-11-11T15:57:43.181Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-11T15:57:43.185Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-11T15:57:51.819Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-11T15:58:06.799Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-11T15:58:06.849Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-11T15:58:34.005Z","node":"NODE2","message":"Mat nguon 12V"}
+{"time":"2026-11-11T16:00:55.371Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-11T16:00:55.822Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-11T16:01:03.770Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-11T16:01:06.170Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-11T16:01:08.385Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-11T16:01:58.470Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-11T16:01:58.576Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-11T16:03:15.128Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-11T16:03:17.402Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-11T16:03:31.491Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-11T16:03:31.597Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-11T16:03:38.540Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-11T16:03:38.727Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-11T16:03:42.238Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-11T16:03:42.923Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-11T16:03:44.850Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-11T16:03:51.148Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-11T16:03:51.195Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-11T16:04:16.611Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-11T16:04:16.659Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-11T16:05:53.251Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-11T16:08:33.334Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-11T16:17:58.652Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-11T16:21:33.005Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-11T16:21:33.796Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-11T16:21:44.212Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-11T16:21:50.077Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-11T16:24:15.229Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-11T16:41:06.325Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-11T16:41:07.262Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-11T16:41:56.741Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-11T16:43:51.343Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-11T16:43:57.110Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-11T16:44:56.116Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-11T16:45:04.114Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-11T16:45:06.916Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-11T16:45:16.295Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-11T16:45:18.573Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-11T16:45:26.981Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-11T16:55:55.758Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-11T16:55:58.368Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-11T16:56:02.210Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-11T17:02:44.810Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-11T17:02:50.658Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-11T17:02:51.171Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-11T17:09:07.850Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-11T17:09:10.327Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-11T17:09:11.010Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-11T17:09:14.184Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-11T17:09:15.095Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-11T17:54:57.813Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-11T17:55:03.236Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T06:13:55.182Z","node":"NODE1","message":"Nhiet do ngoai 2-8 do C | Do am vuot 70%"}
+{"time":"2026-11-14T06:16:10.442Z","node":"NODE1","message":"Nhiet do ngoai 2-8 do C | Do am vuot 70%"}
+{"time":"2026-11-14T06:19:35.652Z","node":"NODE1","message":"Nhiet do ngoai 2-8 do C | Do am vuot 70%"}
+{"time":"2026-11-14T08:06:38.319Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T08:07:10.988Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T08:07:11.857Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T08:07:13.406Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T08:07:27.836Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T08:22:01.451Z","node":"NODE2","message":"Mat nguon 12V"}
+{"time":"2026-11-14T08:22:15.268Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T08:22:22.249Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T08:23:39.992Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T08:24:56.347Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T08:24:57.356Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T08:24:59.431Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T08:25:12.102Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T08:25:24.492Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T08:25:26.631Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T08:25:28.465Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T08:28:45.969Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T08:32:29.828Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T08:33:37.574Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T08:33:38.556Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T08:34:03.937Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T08:35:01.426Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T08:35:28.042Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T08:35:32.333Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T08:40:57.367Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T08:40:59.088Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T08:41:03.439Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T08:41:44.888Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T08:41:46.404Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T08:42:24.665Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T08:44:05.371Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T08:44:39.514Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T08:44:53.846Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T08:44:59.386Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T08:45:01.721Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T08:45:04.243Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T08:45:22.732Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T08:45:32.693Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T08:45:34.287Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T08:45:39.261Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T08:45:45.454Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T08:45:46.070Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T08:45:53.391Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T08:46:10.729Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T08:47:55.129Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T08:48:31.664Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T08:52:42.726Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T15:27:53.529Z","node":"NODE2","message":"Mat nguon 12V"}
+{"time":"2026-11-14T15:28:14.011Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T15:28:15.148Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T15:28:15.960Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T15:28:17.597Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T15:28:21.630Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T15:28:24.382Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T15:28:38.062Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T15:28:40.963Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T15:28:43.380Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T15:29:43.661Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T15:29:50.667Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T15:30:32.235Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T15:30:43.723Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T15:31:13.635Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T15:31:16.253Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T15:33:36.553Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T15:35:35.428Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T15:37:52.285Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T15:38:39.372Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T15:39:01.194Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T15:39:25.214Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T15:39:29.478Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T15:40:16.145Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T15:40:24.566Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T15:40:26.523Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T15:40:50.717Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T15:41:02.709Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T15:41:03.646Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T15:41:12.958Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T15:41:33.829Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T15:41:56.892Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T16:06:54.137Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T16:07:02.688Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T16:07:05.065Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T16:07:07.636Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T16:07:30.076Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T16:07:34.446Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T16:07:46.678Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T16:07:52.299Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T16:08:00.492Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T16:08:39.607Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T16:08:52.259Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T16:08:56.481Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T16:09:09.435Z","node":"NODE2","message":"Mat nguon 12V"}
+{"time":"2026-11-14T17:14:53.348Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T17:22:56.401Z","node":"NODE2","message":"Mat nguon 12V"}
+{"time":"2026-11-14T17:31:01.832Z","node":"NODE2","message":"Mat nguon 12V"}
+{"time":"2026-11-14T17:31:20.046Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-14T17:31:20.765Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-14T17:31:21.546Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-14T17:31:22.308Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-14T17:31:25.027Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-14T17:31:31.130Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-14T17:31:32.051Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-14T17:31:34.314Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-14T17:31:45.570Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-14T17:31:47.942Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-14T17:31:49.880Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-14T17:31:51.362Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-14T17:31:54.609Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-14T17:31:56.465Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-14T17:32:01.008Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-14T17:32:03.454Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-14T17:32:08.667Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-14T17:32:10.629Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-14T17:32:15.540Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-14T17:32:18.119Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-14T17:32:20.623Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-14T17:32:23.436Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T17:32:31.627Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T17:32:38.211Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-14T17:32:40.241Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-14T17:32:50.503Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-14T17:32:51.058Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T17:32:52.986Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-14T17:32:56.882Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-14T17:33:01.468Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-14T17:33:04.362Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-14T17:33:06.905Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T17:33:15.899Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-14T17:33:18.052Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-14T17:33:50.741Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T17:34:25.506Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T17:34:31.114Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T17:36:11.724Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T17:36:13.792Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-14T17:36:14.056Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T17:36:17.593Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T17:37:37.698Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T17:38:16.314Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T17:38:17.592Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T17:38:27.478Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T17:51:04.618Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T17:51:05.718Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-14T17:51:18.529Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T17:55:53.337Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T17:56:58.915Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T18:04:48.016Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T18:04:50.539Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T18:06:19.834Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T18:06:21.598Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T18:06:28.101Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T18:07:50.082Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T18:07:50.955Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T18:08:00.486Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-14T18:08:07.829Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T18:08:12.697Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-14T18:08:13.801Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T18:08:25.263Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T18:08:28.672Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T18:08:29.728Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T18:08:30.910Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T18:08:31.784Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-14T18:09:19.172Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-16T18:43:48.371Z","node":"NODE1","message":"Nhiet do ngoai 2-8 do C | Do am vuot 70%"}
+{"time":"2026-11-16T18:47:41.854Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-16T18:47:42.549Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-16T18:47:44.474Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-16T19:00:00.961Z","node":"NODE1","message":"Nhiet do ngoai 2-8 do C | Do am vuot 70%"}
+{"time":"2026-11-16T19:00:56.845Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-16T19:00:58.509Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-16T19:01:00.256Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-16T19:15:54.144Z","node":"NODE1","message":"Nhiet do ngoai 2-8 do C | Do am vuot 70%"}
+{"time":"2026-11-16T19:20:22.450Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-16T19:20:23.844Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-16T19:20:26.056Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-16T19:22:54.430Z","node":"NODE1","message":"Nhiet do ngoai 2-8 do C | Do am vuot 70%"}
+{"time":"2026-11-16T19:24:43.021Z","node":"NODE1","message":"Nhiet do ngoai 2-8 do C | Do am vuot 70%"}
+{"time":"2026-11-16T19:27:17.341Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-16T19:27:18.820Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-16T19:27:20.242Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-16T19:27:21.185Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-16T19:30:48.733Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-16T19:30:51.008Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-16T20:11:54.345Z","node":"NODE1","message":"Nhiet do ngoai 9-14 do C | Do am vuot 70%"}
+{"time":"2026-11-16T20:12:25.499Z","node":"NODE1","message":"Telegram nhiet do: HIGH, gia tri 18.8"}
+{"time":"2026-11-16T20:12:25.508Z","node":"NODE1","message":"Telegram do am: HIGH, gia tri 82.5"}
+{"time":"2026-11-16T20:26:54.322Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-16T20:26:54.325Z","node":"NODE2","message":"Mat nguon 12V"}
+{"time":"2026-11-16T20:31:28.515Z","node":"NODE1","message":"Nhiet do ngoai 9-14 do C | Do am vuot 70%"}
+{"time":"2026-11-16T20:33:12.520Z","node":"NODE1","message":"Nhiet do ngoai 9-14 do C | Do am vuot 70%"}
+{"time":"2026-11-16T20:33:43.492Z","node":"NODE1","message":"Telegram nhiet do: HIGH, gia tri 23.3"}
+{"time":"2026-11-16T20:33:43.510Z","node":"NODE1","message":"Telegram do am: HIGH, gia tri 82.8"}
+{"time":"2026-11-17T02:08:35.326Z","node":"NODE1","message":"Nhiet do ngoai 9-14 do C | Do am vuot 70%"}
+{"time":"2026-11-17T02:09:13.375Z","node":"NODE1","message":"Nhiet do ngoai 9-14 do C | Do am vuot 70%"}
+{"time":"2026-11-17T02:09:45.820Z","node":"NODE1","message":"Telegram do am: HIGH, gia tri 92.3"}
+{"time":"2026-11-17T02:09:45.837Z","node":"NODE1","message":"Telegram nhiet do: HIGH, gia tri 22.9"}
+{"time":"2026-11-17T02:09:58.309Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:10:03.687Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:10:11.819Z","node":"NODE2","message":"Mat nguon 12V"}
+{"time":"2026-11-17T02:10:18.215Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:10:21.603Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:10:25.710Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:10:27.459Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:10:28.580Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:10:33.764Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:10:35.418Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:10:42.875Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:10:45.926Z","node":"NODE2","message":"Mat nguon 12V"}
+{"time":"2026-11-17T02:11:17.467Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:11:21.788Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:11:23.144Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:11:28.419Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:11:31.639Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:11:33.800Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-17T02:11:34.145Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:11:35.318Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-17T02:11:36.142Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:11:36.784Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:11:39.661Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:11:45.475Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:11:59.081Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:12:03.405Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:12:07.368Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:12:11.961Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-17T02:12:13.692Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-17T02:12:17.181Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-17T02:12:17.864Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:12:23.343Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:12:34.037Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:12:36.872Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:12:38.687Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:12:40.708Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:12:47.849Z","node":"NODE1","message":"Telegram nhiet do: HIGH, gia tri 21.9"}
+{"time":"2026-11-17T02:12:47.888Z","node":"NODE1","message":"Telegram do am: HIGH, gia tri 92.2"}
+{"time":"2026-11-17T02:13:16.127Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:15:05.392Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:15:35.478Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:15:50.805Z","node":"NODE1","message":"Telegram nhiet do: HIGH, gia tri 21.6"}
+{"time":"2026-11-17T02:15:50.828Z","node":"NODE1","message":"Telegram do am: HIGH, gia tri 92.0"}
+{"time":"2026-11-17T02:16:15.531Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-17T02:18:52.957Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:19:40.055Z","node":"NODE1","message":"Telegram nhiet do: HIGH, gia tri 23.5"}
+{"time":"2026-11-17T02:19:40.065Z","node":"NODE1","message":"Telegram do am: HIGH, gia tri 91.9"}
+{"time":"2026-11-17T02:20:35.095Z","node":"NODE1","message":"Nhiet do ngoai 9-14 do C | Do am vuot 70%"}
+{"time":"2026-11-17T02:21:08.060Z","node":"NODE1","message":"Telegram do am: HIGH, gia tri 91.8"}
+{"time":"2026-11-17T02:21:08.141Z","node":"NODE1","message":"Telegram nhiet do: HIGH, gia tri 22.6"}
+{"time":"2026-11-17T02:23:09.625Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:23:15.730Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:24:09.565Z","node":"NODE1","message":"Telegram nhiet do: HIGH, gia tri 21.6"}
+{"time":"2026-11-17T02:24:09.615Z","node":"NODE1","message":"Telegram do am: HIGH, gia tri 91.5"}
+{"time":"2026-11-17T02:24:45.154Z","node":"NODE2","message":"Mat nguon 12V"}
+{"time":"2026-11-17T02:24:55.464Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:25:26.212Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:25:41.070Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:25:55.049Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:25:57.978Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:27:09.989Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:27:12.497Z","node":"NODE1","message":"Telegram do am: HIGH, gia tri 91.2"}
+{"time":"2026-11-17T02:27:12.534Z","node":"NODE1","message":"Telegram nhiet do: HIGH, gia tri 21.4"}
+{"time":"2026-11-17T02:28:23.779Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:28:28.948Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:28:50.147Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:29:01.458Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:29:03.102Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:29:05.127Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:29:07.409Z","node":"NODE2","message":"Mat nguon 12V"}
+{"time":"2026-11-17T02:29:16.534Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:29:18.503Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:30:13.615Z","node":"NODE1","message":"Telegram do am: HIGH, gia tri 90.9"}
+{"time":"2026-11-17T02:30:13.650Z","node":"NODE1","message":"Telegram nhiet do: HIGH, gia tri 21.1"}
+{"time":"2026-11-17T02:30:43.564Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:30:56.878Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:31:20.974Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:33:14.805Z","node":"NODE1","message":"Telegram do am: HIGH, gia tri 90.7"}
+{"time":"2026-11-17T02:33:14.812Z","node":"NODE1","message":"Telegram nhiet do: HIGH, gia tri 21.2"}
+{"time":"2026-11-17T02:35:49.360Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:35:59.488Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:36:15.917Z","node":"NODE1","message":"Telegram do am: HIGH, gia tri 90.5"}
+{"time":"2026-11-17T02:36:15.961Z","node":"NODE1","message":"Telegram nhiet do: HIGH, gia tri 21.5"}
+{"time":"2026-11-17T02:36:31.399Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:36:50.588Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:36:52.254Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:36:56.361Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:37:00.667Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:37:24.129Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:38:51.623Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:38:53.418Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:39:17.046Z","node":"NODE1","message":"Telegram do am: HIGH, gia tri 90.2"}
+{"time":"2026-11-17T02:39:17.082Z","node":"NODE1","message":"Telegram nhiet do: HIGH, gia tri 21.5"}
+{"time":"2026-11-17T02:39:19.315Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:39:27.548Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:39:30.455Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:40:09.100Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:40:10.351Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:40:11.106Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:41:45.982Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:41:46.719Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:41:55.745Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-17T02:42:09.092Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:42:14.594Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:42:18.232Z","node":"NODE1","message":"Telegram nhiet do: HIGH, gia tri 22.5"}
+{"time":"2026-11-17T02:42:18.269Z","node":"NODE1","message":"Telegram do am: HIGH, gia tri 90.1"}
+{"time":"2026-11-17T02:42:27.553Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:42:36.890Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:42:39.228Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:42:45.908Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:42:50.328Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:42:51.728Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:43:12.819Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:43:25.895Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:43:32.096Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:43:37.044Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:44:33.576Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:45:19.384Z","node":"NODE1","message":"Telegram nhiet do: HIGH, gia tri 22.3"}
+{"time":"2026-11-17T02:45:19.434Z","node":"NODE1","message":"Telegram do am: HIGH, gia tri 89.8"}
+{"time":"2026-11-17T02:48:20.558Z","node":"NODE1","message":"Telegram do am: HIGH, gia tri 89.5"}
+{"time":"2026-11-17T02:48:20.607Z","node":"NODE1","message":"Telegram nhiet do: HIGH, gia tri 22.1"}
+{"time":"2026-11-17T02:51:21.969Z","node":"NODE1","message":"Telegram nhiet do: HIGH, gia tri 22.1"}
+{"time":"2026-11-17T02:51:22.080Z","node":"NODE1","message":"Telegram do am: HIGH, gia tri 89.2"}
+{"time":"2026-11-17T02:52:21.821Z","node":"NODE2","message":"Mat nguon 12V"}
+{"time":"2026-11-17T02:53:05.749Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:53:07.941Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:54:24.908Z","node":"NODE1","message":"Telegram do am: HIGH, gia tri 88.8"}
+{"time":"2026-11-17T02:54:24.955Z","node":"NODE1","message":"Telegram nhiet do: HIGH, gia tri 22.1"}
+{"time":"2026-11-17T02:55:33.898Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:55:34.770Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:55:37.087Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:55:46.245Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-17T02:57:26.064Z","node":"NODE1","message":"Telegram do am: HIGH, gia tri 88.4"}
+{"time":"2026-11-17T02:57:26.100Z","node":"NODE1","message":"Telegram nhiet do: HIGH, gia tri 22.2"}
+{"time":"2026-11-17T03:00:03.183Z","node":"NODE1","message":"Telegram do am: HIGH, gia tri 88.3"}
+{"time":"2026-11-17T03:00:03.341Z","node":"NODE1","message":"Telegram nhiet do: HIGH, gia tri 24.1"}
+{"time":"2026-11-17T03:03:08.526Z","node":"NODE1","message":"Telegram nhiet do: HIGH, gia tri 22.9"}
+{"time":"2026-11-17T03:03:08.545Z","node":"NODE1","message":"Telegram do am: HIGH, gia tri 88.0"}
+{"time":"2026-11-17T03:06:11.093Z","node":"NODE1","message":"Telegram do am: HIGH, gia tri 87.9"}
+{"time":"2026-11-17T03:06:11.149Z","node":"NODE1","message":"Telegram nhiet do: HIGH, gia tri 23.0"}
+{"time":"2026-11-17T03:09:12.427Z","node":"NODE1","message":"Telegram nhiet do: HIGH, gia tri 22.7"}
+{"time":"2026-11-17T03:09:12.716Z","node":"NODE1","message":"Telegram do am: HIGH, gia tri 87.6"}
+{"time":"2026-11-17T03:12:15.325Z","node":"NODE1","message":"Telegram nhiet do: HIGH, gia tri 22.6"}
+{"time":"2026-11-17T03:12:15.369Z","node":"NODE1","message":"Telegram do am: HIGH, gia tri 87.3"}
+{"time":"2026-11-17T03:15:16.440Z","node":"NODE1","message":"Telegram nhiet do: HIGH, gia tri 22.6"}
+{"time":"2026-11-17T03:15:16.668Z","node":"NODE1","message":"Telegram do am: HIGH, gia tri 86.9"}
+{"time":"2026-11-17T03:18:18.345Z","node":"NODE1","message":"Telegram nhiet do: HIGH, gia tri 22.5"}
+{"time":"2026-11-17T03:18:19.324Z","node":"NODE1","message":"Telegram do am: HIGH, gia tri 86.5"}
+{"time":"2026-11-17T03:21:20.685Z","node":"NODE1","message":"Telegram do am: HIGH, gia tri 86.0"}
+{"time":"2026-11-17T03:21:21.776Z","node":"NODE1","message":"Telegram nhiet do: HIGH, gia tri 22.5"}
+{"time":"2026-11-17T03:24:23.210Z","node":"NODE1","message":"Telegram do am: HIGH, gia tri 85.7"}
+{"time":"2026-11-17T03:25:13.041Z","node":"NODE1","message":"Nhiet do ngoai 9-14 do C | Do am vuot 70%"}
+{"time":"2026-11-17T03:25:45.866Z","node":"NODE1","message":"Telegram nhiet do: HIGH, gia tri 22.5"}
+{"time":"2026-11-17T03:25:46.550Z","node":"NODE1","message":"Telegram do am: HIGH, gia tri 85.5"}
+{"time":"2026-11-17T03:28:49.275Z","node":"NODE1","message":"Telegram nhiet do: HIGH, gia tri 22.5"}
+{"time":"2026-11-17T03:28:49.901Z","node":"NODE1","message":"Telegram do am: HIGH, gia tri 85.1"}
+{"time":"2026-11-17T03:31:50.437Z","node":"NODE1","message":"Telegram nhiet do: HIGH, gia tri 22.5"}
+{"time":"2026-11-17T03:31:51.865Z","node":"NODE1","message":"Telegram do am: HIGH, gia tri 84.8"}
+{"time":"2026-11-18T08:59:42.287Z","node":"NODE1","message":"Do am vuot 70%"}
+{"time":"2026-11-18T09:01:17.721Z","node":"NODE1","message":"Telegram do am: HIGH, gia tri 79.9"}
+{"time":"2026-11-18T09:04:21.180Z","node":"NODE1","message":"Nhiet do ngoai 9-14 do C | Do am vuot 70%"}
+{"time":"2026-11-18T09:04:21.962Z","node":"NODE1","message":"Telegram do am: HIGH, gia tri 80.0"}
+{"time":"2026-11-18T09:04:56.934Z","node":"NODE1","message":"Telegram nhiet do: HIGH, gia tri 14.7"}
+{"time":"2026-11-18T09:11:43.883Z","node":"NODE1","message":"Nhiet do ngoai 9-14 do C | Do am vuot 80%"}
+{"time":"2026-11-18T09:12:15.023Z","node":"NODE1","message":"Telegram do am: HIGH, gia tri 81.4"}
+{"time":"2026-11-18T09:12:15.032Z","node":"NODE1","message":"Telegram nhiet do: HIGH, gia tri 19.8"}
+{"time":"2026-11-18T09:14:30.993Z","node":"NODE1","message":"Nhiet do ngoai 10-14 do C | Do am vuot 80%"}
+{"time":"2026-11-18T09:15:02.088Z","node":"NODE1","message":"Telegram nhiet do: HIGH, gia tri 16.4"}
+{"time":"2026-11-18T09:15:02.114Z","node":"NODE1","message":"Telegram do am: HIGH, gia tri 81.8"}
+{"time":"2026-11-18T09:18:04.968Z","node":"NODE1","message":"Telegram nhiet do: HIGH, gia tri 14.8"}
+{"time":"2026-11-18T09:18:05.851Z","node":"NODE1","message":"Telegram do am: HIGH, gia tri 82.2"}
+{"time":"2026-11-18T09:21:06.079Z","node":"NODE1","message":"Telegram nhiet do: HIGH, gia tri 14.4"}
+{"time":"2026-11-18T09:21:07.603Z","node":"NODE1","message":"Telegram do am: HIGH, gia tri 82.2"}
+{"time":"2026-11-18T09:23:54.090Z","node":"NODE1","message":"Do am vuot 80%"}
+{"time":"2026-11-18T09:24:10.177Z","node":"NODE1","message":"Nhiet do ngoai 10-14 do C | Do am vuot 80%"}
+{"time":"2026-11-18T09:24:12.190Z","node":"NODE1","message":"Do am vuot 80%"}
+{"time":"2026-11-18T09:24:25.260Z","node":"NODE1","message":"Telegram do am: HIGH, gia tri 82.1"}
+{"time":"2026-11-18T09:27:28.088Z","node":"NODE1","message":"Telegram do am: HIGH, gia tri 81.8"}
+{"time":"2026-11-18T09:31:18.060Z","node":"NODE1","message":"Nhiet do ngoai 10-14 do C | Do am vuot 80%"}
+{"time":"2026-11-18T09:31:49.229Z","node":"NODE1","message":"Telegram nhiet do: HIGH, gia tri 14.7"}
+{"time":"2026-11-18T09:31:49.265Z","node":"NODE1","message":"Telegram do am: HIGH, gia tri 81.7"}
+{"time":"2026-11-18T09:33:22.391Z","node":"NODE1","message":"Do am vuot 80%"}
+{"time":"2026-11-18T09:34:51.843Z","node":"NODE1","message":"Telegram do am: HIGH, gia tri 81.5"}
+{"time":"2026-11-18T09:37:52.998Z","node":"NODE1","message":"Telegram do am: HIGH, gia tri 81.4"}
+{"time":"2026-11-18T09:40:54.177Z","node":"NODE1","message":"Telegram do am: HIGH, gia tri 81.3"}
+{"time":"2026-11-18T09:43:48.351Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-18T09:43:52.365Z","node":"NODE1","message":"Nhiet do ngoai 10-14 do C | Do am vuot 80%"}
+{"time":"2026-11-18T09:43:55.261Z","node":"NODE1","message":"Telegram do am: HIGH, gia tri 81.4"}
+{"time":"2026-11-18T09:44:18.530Z","node":"NODE1","message":"Do am vuot 80%"}
+{"time":"2026-11-18T09:46:25.275Z","node":"NODE1","message":"Do am vuot 80%"}
+{"time":"2026-11-18T09:46:57.399Z","node":"NODE1","message":"Telegram do am: HIGH, gia tri 81.2"}
+{"time":"2026-11-18T09:50:00.619Z","node":"NODE1","message":"Telegram do am: HIGH, gia tri 81.1"}
+{"time":"2026-11-18T09:53:02.629Z","node":"NODE1","message":"Telegram do am: HIGH, gia tri 81.0"}
+{"time":"2026-11-18T09:53:23.904Z","node":"NODE1","message":"Do am vuot 80%"}
+{"time":"2026-11-18T09:53:55.070Z","node":"NODE1","message":"Telegram do am: HIGH, gia tri 81.0"}
+{"time":"2026-11-18T09:55:20.653Z","node":"NODE1","message":"Do am vuot 80%"}
+{"time":"2026-11-18T09:55:29.173Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-18T09:55:51.087Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-18T09:55:51.809Z","node":"NODE1","message":"Telegram do am: HIGH, gia tri 81.0"}
+{"time":"2026-11-18T09:55:54.054Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-18T09:56:11.364Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-18T09:56:12.982Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-18T09:56:22.012Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-18T09:56:25.662Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-18T09:56:29.090Z","node":"NODE1","message":"Nhiet do ngoai 10-14 do C | Do am vuot 80%"}
+{"time":"2026-11-18T09:56:41.169Z","node":"NODE1","message":"Do am vuot 80%"}
+{"time":"2026-11-18T09:57:02.196Z","node":"NODE2","message":"Cua 1 mo"}
+{"time":"2026-11-18T09:57:02.664Z","node":"NODE2","message":"Cua 2 mo"}
+{"time":"2026-11-18T09:57:07.333Z","node":"NODE1","message":"Nhiet do ngoai 10-14 do C | Do am vuot 80%"}
+{"time":"2026-11-18T09:57:23.437Z","node":"NODE1","message":"Do am vuot 80%"}
+{"time":"2026-11-18T09:58:52.901Z","node":"NODE1","message":"Telegram do am: HIGH, gia tri 80.9"}
+{"time":"2026-11-18T10:01:54.259Z","node":"NODE1","message":"Telegram do am: HIGH, gia tri 80.9"}
+{"time":"2026-11-18T10:04:55.205Z","node":"NODE1","message":"Telegram do am: HIGH, gia tri 80.8"}
+{"time":"2026-11-18T10:07:56.358Z","node":"NODE1","message":"Telegram do am: HIGH, gia tri 80.8"}
+{"time":"2026-11-18T10:10:57.455Z","node":"NODE1","message":"Telegram do am: HIGH, gia tri 80.7"}
+{"time":"2026-11-18T10:13:58.503Z","node":"NODE1","message":"Telegram do am: HIGH, gia tri 80.7"}
+{"time":"2026-11-18T10:17:26.896Z","category":"temperature","message":"Do am vuot 80%"}
+{"time":"2026-11-18T10:17:58.049Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 80.6"}
+{"time":"2026-11-18T10:18:20.622Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-18T10:18:21.661Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-18T10:18:27.254Z","category":"temperature","message":"Nhiet do ngoai 10-14 do C | Do am vuot 80%"}
+{"time":"2026-11-18T10:18:58.347Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 14.2"}
+{"time":"2026-11-18T10:19:51.758Z","category":"temperature","message":"Do am vuot 80%"}
+{"time":"2026-11-18T10:20:59.040Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 80.5"}
+{"time":"2026-11-18T10:24:00.094Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 80.5"}
+{"time":"2026-11-18T10:27:01.277Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 80.5"}
+{"time":"2026-11-18T10:37:54.216Z","category":"temperature","message":"Do am vuot 80%"}
+{"time":"2026-11-18T10:38:08.814Z","category":"door_power","message":"Mat nguon 12V"}
+{"time":"2026-11-18T10:38:25.354Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 80.5"}
+{"time":"2026-11-18T10:41:26.366Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 80.5"}
+{"time":"2026-11-18T10:44:27.406Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 80.4"}
+{"time":"2026-11-18T10:47:01.449Z","category":"temperature","message":"Nhiet do ngoai 10-14 do C | Do am vuot 80%"}
+{"time":"2026-11-18T10:47:03.461Z","category":"temperature","message":"Do am vuot 80%"}
+{"time":"2026-11-18T10:47:05.473Z","category":"temperature","message":"Nhiet do ngoai 10-14 do C | Do am vuot 80%"}
+{"time":"2026-11-18T10:47:28.524Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 80.5"}
+{"time":"2026-11-18T10:47:36.509Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 14.1"}
+{"time":"2026-11-18T10:50:28.092Z","category":"door_power","message":"Mat nguon 12V"}
+{"time":"2026-11-18T10:50:29.569Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 80.7"}
+{"time":"2026-11-18T10:50:37.674Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 15.8"}
+{"time":"2026-11-18T12:19:40.191Z","category":"temperature","message":"Nhiet do ngoai 10-14 do C | Do am vuot 80%"}
+{"time":"2026-11-18T12:42:04.724Z","category":"door_power","message":"Mat nguon 12V"}
+{"time":"2026-11-18T12:42:04.892Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-18T12:42:31.709Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 92.8"}
+{"time":"2026-11-18T12:42:31.740Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 27.8"}
+{"time":"2026-11-18T12:43:48.319Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-18T12:45:33.070Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 27.9"}
+{"time":"2026-11-18T12:45:33.408Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 92.8"}
+{"time":"2026-11-18T12:48:34.254Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 25.3"}
+{"time":"2026-11-18T12:48:35.843Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 92.6"}
+{"time":"2026-11-18T12:51:35.401Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 24.1"}
+{"time":"2026-11-18T12:51:37.012Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 92.5"}
+{"time":"2026-11-18T12:54:36.583Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 23.5"}
+{"time":"2026-11-18T12:54:38.171Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 92.4"}
+{"time":"2026-11-18T12:57:37.731Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 23.3"}
+{"time":"2026-11-18T12:57:39.321Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 92.2"}
+{"time":"2026-11-18T12:57:41.804Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-18T12:57:44.004Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-18T12:57:44.005Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-18T12:57:46.208Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-18T12:57:58.906Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-18T12:57:59.716Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-18T13:00:38.898Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 19.5"}
+{"time":"2026-11-18T13:00:40.466Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 91.6"}
+{"time":"2026-11-18T13:03:40.055Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 17.8"}
+{"time":"2026-11-18T13:03:41.642Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 91.3"}
+{"time":"2026-11-18T13:06:41.451Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 16.9"}
+{"time":"2026-11-18T13:06:42.968Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 90.9"}
+{"time":"2026-11-18T13:09:42.623Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 16.3"}
+{"time":"2026-11-18T13:09:44.042Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 90.7"}
+{"time":"2026-11-18T13:12:43.641Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 15.8"}
+{"time":"2026-11-18T13:12:45.127Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 90.5"}
+{"time":"2026-11-18T13:14:58.518Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-18T13:15:00.807Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-18T13:15:03.710Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-18T13:15:05.104Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-18T13:15:23.381Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-18T13:15:23.797Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-18T13:15:28.346Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-18T13:15:29.221Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-18T13:15:46.145Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 16.7"}
+{"time":"2026-11-18T13:15:49.256Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-18T13:15:50.364Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-18T13:15:50.947Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-18T13:15:54.376Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-18T13:15:56.245Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-18T13:15:58.363Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-18T13:16:47.157Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 90.3"}
+{"time":"2026-11-18T13:18:48.147Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 15.5"}
+{"time":"2026-11-18T13:19:48.295Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 90.1"}
+{"time":"2026-11-18T13:21:49.072Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 15.2"}
+{"time":"2026-11-18T13:22:50.739Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 89.9"}
+{"time":"2026-11-18T13:24:50.289Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 14.9"}
+{"time":"2026-11-18T13:25:52.719Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 89.8"}
+{"time":"2026-11-18T13:27:55.484Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 14.9"}
+{"time":"2026-11-18T13:28:53.804Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 89.7"}
+{"time":"2026-11-18T13:31:00.260Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 14.8"}
+{"time":"2026-11-18T13:31:55.737Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 89.5"}
+{"time":"2026-11-18T13:34:02.086Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 14.8"}
+{"time":"2026-11-18T13:34:58.821Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 89.4"}
+{"time":"2026-11-18T13:37:06.214Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 15.1"}
+{"time":"2026-11-18T13:37:13.034Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-18T13:37:13.943Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-18T13:37:16.324Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-18T13:38:01.369Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 89.3"}
+{"time":"2026-11-18T13:40:08.447Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 15.2"}
+{"time":"2026-11-18T13:41:02.595Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 89.2"}
+{"time":"2026-11-18T13:43:14.558Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 15.2"}
+{"time":"2026-11-18T13:44:04.947Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 89.0"}
+{"time":"2026-11-18T13:45:25.520Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-18T13:45:37.282Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-18T13:45:38.810Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-18T13:45:39.601Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-18T13:46:13.452Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-18T13:46:16.743Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 16.0"}
+{"time":"2026-11-18T13:47:06.834Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 88.9"}
+{"time":"2026-11-18T13:49:17.699Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 14.6"}
+{"time":"2026-11-18T13:50:09.639Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 88.7"}
+{"time":"2026-11-18T13:52:18.790Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 14.3"}
+{"time":"2026-11-18T13:53:11.149Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 88.5"}
+{"time":"2026-11-18T13:55:23.452Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 14.3"}
+{"time":"2026-11-18T13:56:12.324Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 88.4"}
+{"time":"2026-11-18T13:58:25.172Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 14.3"}
+{"time":"2026-11-18T13:59:13.460Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 88.2"}
+{"time":"2026-11-18T14:03:03.045Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 14.4"}
+{"time":"2026-11-18T14:03:03.177Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 88.0"}
+{"time":"2026-11-18T14:06:04.151Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 14.4"}
+{"time":"2026-11-18T14:06:04.493Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 87.8"}
+{"time":"2026-11-18T14:09:05.468Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 14.5"}
+{"time":"2026-11-18T14:09:06.894Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 87.7"}
+{"time":"2026-11-18T14:12:06.557Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 14.5"}
+{"time":"2026-11-18T14:12:08.076Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 87.6"}
+{"time":"2026-11-18T14:15:07.604Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 14.4"}
+{"time":"2026-11-18T14:15:09.233Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 87.5"}
+{"time":"2026-11-18T14:18:08.931Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 14.6"}
+{"time":"2026-11-18T14:18:10.403Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 87.3"}
+{"time":"2026-11-18T14:20:09.426Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-18T14:20:16.368Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-18T14:20:47.956Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-18T14:20:49.564Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-18T14:20:52.059Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-18T14:21:09.939Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 16.1"}
+{"time":"2026-11-18T14:21:11.494Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 87.3"}
+{"time":"2026-11-18T14:24:11.142Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 14.8"}
+{"time":"2026-11-18T14:24:12.661Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 87.0"}
+{"time":"2026-11-18T14:27:12.253Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 14.6"}
+{"time":"2026-11-18T14:27:13.818Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 86.8"}
+{"time":"2026-11-18T14:30:13.401Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 14.5"}
+{"time":"2026-11-18T14:30:14.999Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 86.7"}
+{"time":"2026-11-18T14:33:15.851Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 14.4"}
+{"time":"2026-11-18T14:33:16.898Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 86.5"}
+{"time":"2026-11-18T14:36:17.780Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 14.3"}
+{"time":"2026-11-18T14:36:19.384Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 86.3"}
+{"time":"2026-11-18T14:39:18.909Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 14.4"}
+{"time":"2026-11-18T14:39:20.513Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 86.2"}
+{"time":"2026-11-18T14:42:20.068Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 14.4"}
+{"time":"2026-11-18T14:42:21.652Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 86.0"}
+{"time":"2026-11-18T14:45:21.966Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 14.4"}
+{"time":"2026-11-18T14:45:23.037Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 85.8"}
+{"time":"2026-11-18T14:48:24.593Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 85.7"}
+{"time":"2026-11-18T14:48:24.638Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 14.4"}
+{"time":"2026-11-18T14:51:25.642Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 85.6"}
+{"time":"2026-11-18T14:51:25.922Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 14.4"}
+{"time":"2026-11-18T14:54:26.804Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 85.4"}
+{"time":"2026-11-18T14:54:28.352Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 14.4"}
+{"time":"2026-11-18T14:57:28.242Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 85.3"}
+{"time":"2026-11-18T14:57:29.570Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 14.4"}
+{"time":"2026-11-18T15:00:31.389Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 14.4"}
+{"time":"2026-11-18T15:00:31.441Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 85.2"}
+{"time":"2026-11-18T15:03:34.298Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 14.5"}
+{"time":"2026-11-18T15:03:34.546Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 85.0"}
+{"time":"2026-11-18T15:06:35.697Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 14.6"}
+{"time":"2026-11-18T15:07:35.845Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 84.8"}
+{"time":"2026-11-18T15:09:36.561Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 14.6"}
+{"time":"2026-11-18T15:11:37.390Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 84.6"}
+{"time":"2026-11-18T15:12:38.099Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 14.5"}
+{"time":"2026-11-18T15:14:38.533Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 84.5"}
+{"time":"2026-11-18T15:15:40.987Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 14.4"}
+{"time":"2026-11-18T15:17:39.956Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 84.4"}
+{"time":"2026-11-18T15:18:43.220Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 14.5"}
+{"time":"2026-11-18T15:20:41.109Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 84.3"}
+{"time":"2026-11-18T15:21:45.288Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 14.6"}
+{"time":"2026-11-18T15:23:45.418Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 84.2"}
+{"time":"2026-11-18T15:24:46.381Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 14.6"}
+{"time":"2026-11-18T15:26:47.141Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 84.1"}
+{"time":"2026-11-18T15:27:47.521Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 14.8"}
+{"time":"2026-11-18T15:29:48.198Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 84.1"}
+{"time":"2026-11-18T15:30:48.595Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 14.8"}
+{"time":"2026-11-18T15:32:49.326Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 84.0"}
+{"time":"2026-11-18T15:33:49.772Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 14.8"}
+{"time":"2026-11-18T15:35:50.391Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 84.0"}
+{"time":"2026-11-18T15:36:50.788Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 14.8"}
+{"time":"2026-11-18T15:38:51.571Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 84.2"}
+{"time":"2026-11-18T15:39:51.926Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 17.4"}
+{"time":"2026-11-18T15:40:57.598Z","category":"door_power","message":"Mat nguon 12V"}
+{"time":"2026-11-19T15:26:19.648Z","category":"temperature","message":"Nhiet do ngoai 10-14 do C"}
+{"time":"2026-11-19T15:26:52.640Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 23.2"}
+{"time":"2026-11-19T15:29:53.925Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T15:29:54.347Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 21.6"}
+{"time":"2026-11-19T15:29:57.063Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T15:30:01.641Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T15:30:09.193Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T15:32:21.750Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T15:32:22.586Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T15:32:24.267Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T15:32:36.065Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T15:32:57.161Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 21.6"}
+{"time":"2026-11-19T15:35:59.993Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 21.3"}
+{"time":"2026-11-19T15:39:02.017Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 21.3"}
+{"time":"2026-11-19T15:39:14.565Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T15:39:16.284Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T15:39:21.575Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T15:42:08.744Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 21.4"}
+{"time":"2026-11-19T15:42:29.118Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T15:42:36.227Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T15:42:45.606Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T15:45:11.393Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 21.4"}
+{"time":"2026-11-19T15:45:30.420Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T15:45:31.605Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T15:45:39.685Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T15:46:08.221Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T15:46:37.278Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T15:46:40.877Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T15:46:42.061Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T15:46:43.110Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T15:46:43.782Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T15:46:45.744Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T15:46:48.056Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T15:47:02.452Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T15:47:44.636Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T15:48:01.681Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T15:48:14.258Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 17.6"}
+{"time":"2026-11-19T15:49:43.672Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T15:50:08.881Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T15:50:10.166Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T15:50:13.236Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T15:51:12.556Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T15:51:15.267Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 14.9"}
+{"time":"2026-11-19T15:51:22.912Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T15:51:23.726Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T15:51:25.677Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T15:51:29.473Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T15:51:42.328Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T15:51:46.370Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T15:51:47.750Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T15:53:35.477Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T15:54:07.285Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T15:54:36.288Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T15:54:50.352Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T15:55:04.774Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T15:55:16.387Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T15:55:58.345Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T15:56:10.021Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T15:56:11.266Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T15:56:13.353Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T15:56:14.015Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T15:56:15.464Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T15:56:18.177Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T15:56:22.508Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T15:58:06.469Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T15:58:08.485Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T15:58:09.908Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T15:58:13.753Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T15:58:15.413Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T15:58:20.168Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T15:58:22.422Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T15:58:23.191Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T15:58:37.573Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T15:58:38.641Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T15:58:40.700Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T15:58:43.921Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T15:58:44.982Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T15:58:48.388Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T15:58:50.421Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T15:58:54.901Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T15:58:57.192Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T15:59:05.973Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T15:59:06.816Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T15:59:08.022Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T15:59:09.550Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T15:59:13.430Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T15:59:14.746Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T15:59:23.615Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T15:59:26.678Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T15:59:28.543Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T15:59:29.749Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T15:59:31.072Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T15:59:53.554Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T15:59:58.373Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:00:00.895Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:00:03.487Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:00:10.921Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:00:12.687Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:00:17.887Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:00:19.526Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:00:22.197Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:00:25.283Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:00:26.823Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:00:28.711Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:00:33.528Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:00:33.542Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:00:34.773Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:00:38.491Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:00:41.712Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:00:43.631Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:00:46.221Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:00:48.132Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:00:49.057Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:00:49.594Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:00:51.170Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:00:54.045Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:00:55.276Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:01:03.769Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:01:06.672Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:01:41.111Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:01:47.201Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:01:48.752Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:01:49.680Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:01:52.924Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:01:53.790Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:01:55.143Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:01:58.435Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:02:00.584Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:02:04.183Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:03:57.698Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:05:14.814Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T16:05:19.521Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T16:05:20.673Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T16:05:28.152Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:05:31.760Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T16:05:33.885Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T16:05:50.218Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:05:52.741Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T16:05:55.900Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T16:05:59.845Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:06:01.261Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:06:14.073Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:06:16.590Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:06:17.504Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:06:19.965Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:06:20.752Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T16:06:22.658Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:06:29.878Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:07:54.093Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:08:15.470Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T16:09:11.932Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:10:02.316Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T16:10:06.778Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:10:13.369Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T16:10:15.722Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T16:10:21.546Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:12:14.232Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T16:12:18.371Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T16:12:26.068Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T16:12:55.736Z","category":"temperature","message":"Nhiet do ngoai 10-14 do C"}
+{"time":"2026-11-19T16:12:56.634Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T16:13:37.034Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T16:14:28.368Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:16:09.189Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:16:22.750Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T16:16:35.024Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:17:05.095Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:17:14.817Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:17:31.902Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:17:48.436Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:17:50.939Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:18:00.528Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:19:29.756Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:20:12.701Z","category":"door_power","message":"Mat nguon 12V"}
+{"time":"2026-11-19T16:20:22.753Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T16:20:23.365Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T16:20:29.236Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T16:20:31.811Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T16:20:35.127Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T16:21:50.309Z","category":"temperature","message":"Nhiet do ngoai 10-14 do C"}
+{"time":"2026-11-19T16:22:22.366Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 14.2"}
+{"time":"2026-11-19T16:22:58.625Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T16:24:04.028Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T16:24:08.455Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T16:24:27.008Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T16:24:39.308Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T16:24:40.559Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T16:24:51.742Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T16:24:53.651Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T16:25:03.060Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T16:25:06.272Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T16:25:16.334Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:25:23.490Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:25:26.486Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:25:32.205Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:25:33.413Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:25:37.606Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:25:39.503Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:25:41.761Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:25:52.190Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:26:06.688Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:26:07.496Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:26:08.402Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:26:10.321Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:26:13.270Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:26:16.087Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:26:19.388Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:27:01.819Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:28:38.099Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T16:28:39.970Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T16:28:55.970Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T16:29:47.392Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:31:28.473Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T16:31:34.503Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T16:33:24.931Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T16:33:51.929Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T16:33:55.428Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T16:33:58.936Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T16:34:04.326Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T16:34:19.884Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:35:39.691Z","category":"temperature","message":"Nhiet do ngoai 10-14 do C"}
+{"time":"2026-11-19T16:35:42.110Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:40:15.893Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T16:40:20.794Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T16:40:27.038Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T16:40:34.363Z","category":"door_power","message":"Mat nguon 12V"}
+{"time":"2026-11-19T16:40:44.687Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T16:44:01.115Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T16:45:10.252Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:45:13.513Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:45:14.951Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:45:18.170Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:45:26.308Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T16:45:32.413Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T16:45:34.667Z","category":"door_power","message":"Mat nguon 12V"}
+{"time":"2026-11-19T16:51:51.140Z","category":"temperature","message":"Nhiet do ngoai 10-14 do C"}
+{"time":"2026-11-19T16:51:56.244Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T16:51:59.834Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T16:53:16.253Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T16:56:07.418Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T16:56:08.781Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T16:59:27.946Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T16:59:31.557Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T16:59:36.771Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T16:59:39.127Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T16:59:40.497Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T16:59:44.237Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T16:59:46.177Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T16:59:48.311Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T17:01:14.651Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T17:01:21.808Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T17:02:08.348Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T17:02:10.462Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T17:02:11.933Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-19T17:02:53.244Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T17:04:21.450Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T17:04:44.791Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T17:04:54.491Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T17:04:54.914Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T17:04:58.432Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T17:05:29.073Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T17:06:25.308Z","category":"temperature","message":"Nhiet do ngoai 10-14 do C"}
+{"time":"2026-11-19T17:07:20.624Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 15.3"}
+{"time":"2026-11-19T17:08:06.906Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T17:09:34.213Z","category":"temperature","message":"Nhiet do ngoai 10-14 do C"}
+{"time":"2026-11-19T17:10:05.294Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 14.1"}
+{"time":"2026-11-19T17:17:03.312Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T17:17:18.782Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T17:17:29.835Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-19T17:22:33.285Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-25T07:43:36.017Z","category":"temperature","message":"Nhiet do ngoai 10-14 do C"}
+{"time":"2026-11-25T07:44:08.142Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 27.9"}
+{"time":"2026-11-25T07:45:55.712Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-25T07:47:32.629Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-25T07:49:58.322Z","category":"door_power","message":"Mat nguon 12V"}
+{"time":"2026-11-25T07:53:34.952Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-25T07:55:40.513Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 28.5"}
+{"time":"2026-11-25T07:58:01.694Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-25T07:59:05.196Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-25T07:59:12.737Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 28.1"}
+{"time":"2026-11-25T07:59:41.282Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-25T08:01:19.333Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 27.9"}
+{"time":"2026-11-25T08:02:40.993Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 27.8"}
+{"time":"2026-11-25T08:02:57.000Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-25T08:05:43.710Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 27.5"}
+{"time":"2026-11-25T08:08:46.991Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 27.3"}
+{"time":"2026-11-25T08:11:53.283Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-25T08:12:20.560Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-25T08:12:48.173Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 25.9"}
+{"time":"2026-11-25T08:15:49.221Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 26.7"}
+{"time":"2026-11-25T08:18:03.155Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-25T08:18:50.987Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 24.1"}
+{"time":"2026-11-25T08:21:52.409Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 22.0"}
+{"time":"2026-11-25T08:25:18.065Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 21.0"}
+{"time":"2026-11-25T08:26:50.944Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 21.3"}
+{"time":"2026-11-25T08:29:53.359Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 25.1"}
+{"time":"2026-11-25T08:33:17.957Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 25.6"}
+{"time":"2026-11-25T08:36:54.727Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 21.7"}
+{"time":"2026-11-25T08:39:55.849Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 20.5"}
+{"time":"2026-11-25T08:42:56.875Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 19.7"}
+{"time":"2026-11-25T08:45:55.173Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 19.4"}
+{"time":"2026-11-25T08:47:06.889Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 19.7"}
+{"time":"2026-11-25T08:50:09.687Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 21.0"}
+{"time":"2026-11-25T08:54:11.223Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 23.3"}
+{"time":"2026-11-25T08:57:12.418Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 25.1"}
+{"time":"2026-11-25T09:00:13.486Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 26.5"}
+{"time":"2026-11-25T09:08:41.906Z","category":"temperature","message":"Nhiet do ngoai 10-14 do C"}
+{"time":"2026-11-25T09:09:13.138Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 29.5"}
+{"time":"2026-11-25T09:11:41.060Z","category":"temperature","message":"Nhiet do ngoai 10-14 do C"}
+{"time":"2026-11-25T09:12:12.221Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 30.2"}
+{"time":"2026-11-25T09:14:19.000Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-25T09:15:14.120Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 29.8"}
+{"time":"2026-11-25T09:16:02.826Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-25T09:18:15.300Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 26.3"}
+{"time":"2026-11-25T09:18:37.852Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-25T09:18:54.601Z","category":"temperature","message":"Chenh lech nhiet do SHT31 va DS18B20 bat thuong: 3.15 do C. Vuot 2.5 do C trong 3 lan do lien tiep."}
+{"time":"2026-11-25T09:19:30.835Z","category":"temperature","message":"Chenh lech nhiet do hai cam bien da het trang thai canh bao. Gia tri hien tai: 2.47 do C."}
+{"time":"2026-11-25T09:19:45.338Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-25T09:19:56.995Z","category":"temperature","message":"Chenh lech nhiet do SHT31 va DS18B20 bat thuong: 3.11 do C. Vuot 2.5 do C trong 3 lan do lien tiep."}
+{"time":"2026-11-25T09:20:44.013Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-25T09:20:47.302Z","category":"temperature","message":"Chenh lech nhiet do hai cam bien da het trang thai canh bao. Gia tri hien tai: 2.44 do C."}
+{"time":"2026-11-25T09:21:16.535Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 24.2"}
+{"time":"2026-11-25T09:24:19.423Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 22.4"}
+{"time":"2026-11-25T09:28:38.189Z","category":"temperature","message":"Nhiet do ngoai 10-14 do C"}
+{"time":"2026-11-25T09:29:11.177Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 21.9"}
+{"time":"2026-11-25T09:30:34.421Z","category":"temperature","message":"Chenh lech nhiet do SHT31 va DS18B20 bat thuong: 3.81 do C. Vuot 2.5 do C trong 3 lan do lien tiep."}
+{"time":"2026-11-25T09:31:14.645Z","category":"temperature","message":"Chenh lech nhiet do hai cam bien da het trang thai canh bao. Gia tri hien tai: 2.46 do C."}
+{"time":"2026-11-25T09:32:13.452Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 23.2"}
+{"time":"2026-11-25T09:35:15.577Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 24.8"}
+{"time":"2026-11-25T09:38:18.049Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 26.4"}
+{"time":"2026-11-25T09:41:34.346Z","category":"temperature","message":"Nhiet do ngoai 10-14 do C"}
+{"time":"2026-11-25T09:42:07.548Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 27.9"}
+{"time":"2026-11-25T09:45:08.553Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 28.9"}
+{"time":"2026-11-25T09:46:01.526Z","category":"temperature","message":"Nhiet do ngoai 10-14 do C"}
+{"time":"2026-11-25T09:46:33.078Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 29.3"}
+{"time":"2026-11-25T09:54:30.963Z","category":"temperature","message":"Nhiet do ngoai 10-14 do C"}
+{"time":"2026-11-25T09:55:04.243Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 31.1"}
+{"time":"2026-11-25T09:58:06.718Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 34.1"}
+{"time":"2026-11-25T10:01:08.390Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 31.9"}
+{"time":"2026-11-25T10:04:11.291Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 31.4"}
+{"time":"2026-11-25T10:07:12.367Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 31.8"}
+{"time":"2026-11-25T10:07:39.639Z","category":"temperature","message":"Nhiet do ngoai 10-14 do C"}
+{"time":"2026-11-25T10:08:12.810Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 31.9"}
+{"time":"2026-11-25T10:11:15.109Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 32.2"}
+{"time":"2026-11-25T10:14:16.487Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 32.6"}
+{"time":"2026-11-25T10:14:42.217Z","category":"temperature","message":"Nhiet do ngoai 10-14 do C"}
+{"time":"2026-11-25T10:15:15.331Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 32.6"}
+{"time":"2026-11-25T10:16:37.454Z","category":"door_power","message":"Mat nguon 12V"}
+{"time":"2026-11-25T10:16:40.168Z","category":"door_power","message":"Nguon chinh da phuc hoi. Thoi gian giam sat mat nguon: 3 giay"}
+{"time":"2026-11-25T10:16:42.606Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-25T10:16:53.485Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-25T10:17:05.677Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 32.3"}
+{"time":"2026-11-25T10:19:37.181Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-26T03:20:56.107Z","category":"temperature","message":"Nhiet do ngoai 10-14 do C"}
+{"time":"2026-11-26T03:22:30.118Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 19.7"}
+{"time":"2026-11-26T03:25:32.186Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 18.8"}
+{"time":"2026-11-26T03:28:17.851Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-26T03:28:33.226Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 18.4"}
+{"time":"2026-11-26T03:28:38.487Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-26T03:28:59.489Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-26T03:31:34.267Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 14.2"}
+{"time":"2026-11-26T03:33:10.161Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-26T03:34:04.847Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-11-26T03:34:12.687Z","category":"temperature","message":"Nhiet do ngoai 10-14 do C"}
+{"time":"2026-11-26T03:34:17.654Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-26T03:35:39.195Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 15.2"}
+{"time":"2026-11-26T03:43:38.772Z","category":"temperature","message":"CANH BAO CHENH LECH HAI CAM BIEN: SHT31 = 12.50 do C, DS18B20 = 15.88 do C, chenh lech = 3.38 do C."}
+{"time":"2026-11-26T03:51:01.721Z","category":"temperature","message":"CANH BAO CHENH LECH HAI CAM BIEN: SHT31 = 11.96 do C, DS18B20 = 15.88 do C, chenh lech = 3.91 do C."}
+{"time":"2026-11-26T03:54:27.010Z","category":"temperature","message":"CHENH LECH HAI CAM BIEN DA PHUC HOI: 0.95 do C."}
+{"time":"2026-11-26T03:57:13.616Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-11-26T03:58:07.087Z","category":"door_power","message":"Mat nguon 12V"}
+{"time":"2026-11-26T03:58:14.664Z","category":"door_power","message":"Nguon chinh da phuc hoi. Thoi gian ghi nhan mat nguon: 8 giay"}
+{"time":"2026-11-26T03:58:36.476Z","category":"door_power","message":"Mat nguon 12V"}
+{"time":"2026-11-26T03:59:02.388Z","category":"door_power","message":"Nguon chinh da phuc hoi. Thoi gian ghi nhan mat nguon: 26 giay"}
+{"time":"2026-12-01T14:19:30.194Z","category":"door_power","message":"Mat nguon 12V"}
+{"time":"2026-12-01T14:19:33.912Z","category":"door_power","message":"Nguon chinh da phuc hoi. Thoi gian ghi nhan mat nguon: 4 giay"}
+{"time":"2026-12-01T14:23:40.741Z","category":"temperature","message":"Nhiet do ngoai 10-14 do C | Do am vuot 80%"}
+{"time":"2026-12-01T14:24:12.643Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 25.1"}
+{"time":"2026-12-01T14:24:12.682Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 83.5"}
+{"time":"2026-12-01T14:25:40.205Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 83.9"}
+{"time":"2026-12-01T14:25:40.245Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 24.1"}
+{"time":"2026-12-01T14:28:43.304Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 22.0"}
+{"time":"2026-12-01T14:28:46.301Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 84.4"}
+{"time":"2026-12-01T14:31:44.294Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 21.1"}
+{"time":"2026-12-01T14:31:47.871Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 84.1"}
+{"time":"2026-12-01T14:33:19.982Z","category":"temperature","message":"Nhiet do ngoai 10-14 do C | Do am vuot 80%"}
+{"time":"2026-12-01T14:33:53.447Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 83.6"}
+{"time":"2026-12-01T14:33:54.492Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 20.7"}
+{"time":"2026-12-01T14:36:55.757Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 82.7"}
+{"time":"2026-12-01T14:36:56.907Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 20.3"}
+{"time":"2026-12-01T14:39:56.683Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 81.8"}
+{"time":"2026-12-01T14:39:58.111Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-12-01T14:39:58.214Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-12-01T14:39:58.684Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 19.9"}
+{"time":"2026-12-01T14:40:12.727Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-12-01T14:42:13.762Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-12-01T14:42:18.360Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-12-01T14:42:19.662Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-12-01T14:42:39.209Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-12-01T14:42:58.038Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 80.9"}
+{"time":"2026-12-01T14:42:59.729Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 17.5"}
+{"time":"2026-12-01T14:43:15.850Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-12-01T14:43:17.554Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-12-01T14:43:35.476Z","category":"temperature","message":"CANH BAO CHENH LECH HAI CAM BIEN: SHT31 = 16.97 do C, DS18B20 = 18.00 do C, chenh lech = 1.03 do C."}
+{"time":"2026-12-01T14:43:39.499Z","category":"temperature","message":"CHENH LECH HAI CAM BIEN DA PHUC HOI: 0.98 do C."}
+{"time":"2026-12-01T14:43:43.522Z","category":"temperature","message":"CANH BAO CHENH LECH HAI CAM BIEN: SHT31 = 16.79 do C, DS18B20 = 17.88 do C, chenh lech = 1.09 do C."}
+{"time":"2026-12-01T14:43:55.884Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-12-01T14:43:59.614Z","category":"temperature","message":"CHENH LECH HAI CAM BIEN DA PHUC HOI: 0.98 do C."}
+{"time":"2026-12-01T14:44:03.635Z","category":"temperature","message":"CANH BAO CHENH LECH HAI CAM BIEN: SHT31 = 16.58 do C, DS18B20 = 17.63 do C, chenh lech = 1.05 do C."}
+{"time":"2026-12-01T14:44:07.657Z","category":"temperature","message":"CHENH LECH HAI CAM BIEN DA PHUC HOI: 0.96 do C."}
+{"time":"2026-12-01T14:44:11.680Z","category":"temperature","message":"CANH BAO CHENH LECH HAI CAM BIEN: SHT31 = 16.45 do C, DS18B20 = 17.50 do C, chenh lech = 1.05 do C."}
+{"time":"2026-12-01T14:45:21.997Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-12-01T14:45:34.527Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-12-01T14:46:01.377Z","category":"temperature","message":"Telegram nhiet do: HIGH, gia tri 15.1"}
+{"time":"2026-12-01T14:46:02.573Z","category":"temperature","message":"Telegram do am: HIGH, gia tri 80.1"}
+{"time":"2026-12-01T14:46:16.379Z","category":"temperature","message":"Nhiet do ngoai 10-14 do C"}
+{"time":"2026-12-01T14:47:05.489Z","category":"door_power","message":"Cua 2 mo"}
+{"time":"2026-12-01T14:47:16.731Z","category":"temperature","message":"CHENH LECH HAI CAM BIEN DA PHUC HOI: 0.99 do C."}
+{"time":"2026-12-01T14:47:20.755Z","category":"temperature","message":"CANH BAO CHENH LECH HAI CAM BIEN: SHT31 = 14.33 do C, DS18B20 = 15.38 do C, chenh lech = 1.04 do C."}
+{"time":"2026-12-01T14:47:28.799Z","category":"temperature","message":"CHENH LECH HAI CAM BIEN DA PHUC HOI: 0.97 do C."}
+{"time":"2026-12-01T14:47:36.843Z","category":"temperature","message":"CANH BAO CHENH LECH HAI CAM BIEN: SHT31 = 14.22 do C, DS18B20 = 15.25 do C, chenh lech = 1.03 do C."}
+{"time":"2026-12-01T14:47:44.890Z","category":"temperature","message":"CHENH LECH HAI CAM BIEN DA PHUC HOI: 0.95 do C."}
+{"time":"2026-12-01T14:47:52.937Z","category":"temperature","message":"CANH BAO CHENH LECH HAI CAM BIEN: SHT31 = 14.12 do C, DS18B20 = 15.13 do C, chenh lech = 1.01 do C."}
+{"time":"2026-12-01T14:48:00.981Z","category":"temperature","message":"CHENH LECH HAI CAM BIEN DA PHUC HOI: 0.95 do C."}
+{"time":"2026-12-01T14:48:13.047Z","category":"temperature","message":"CANH BAO CHENH LECH HAI CAM BIEN: SHT31 = 13.98 do C, DS18B20 = 15.00 do C, chenh lech = 1.02 do C."}
+{"time":"2026-12-01T14:48:15.317Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-12-01T14:48:17.070Z","category":"temperature","message":"CHENH LECH HAI CAM BIEN DA PHUC HOI: 0.86 do C."}
+{"time":"2026-12-01T14:48:17.086Z","category":"temperature","message":"Nhiet do ngoai 10-14 do C"}
+{"time":"2026-12-01T14:48:22.296Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-12-01T14:48:27.748Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-12-01T14:48:44.164Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-12-01T14:48:46.897Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-12-01T14:48:56.544Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-12-01T15:07:45.834Z","category":"door_power","message":"Cua 1 mo"}
+{"time":"2026-12-01T15:08:02.350Z","category":"temperature","message":"CANH BAO CHENH LECH HAI CAM BIEN: SHT31 = 13.95 do C, DS18B20 = 12.88 do C, chenh lech = 1.07 do C."}
+{"time":"2026-12-01T15:08:06.373Z","category":"temperature","message":"CHENH LECH HAI CAM BIEN DA PHUC HOI: 0.91 do C."}
+{"time":"2026-12-01T15:08:06.389Z","category":"temperature","message":"Nhiet do ngoai 10-14 do C"}
+{"time":"2026-12-01T15:43:47.995Z","category":"door_power","message":"Cửa 1 mở"}
+{"time":"2026-12-02T20:45:17.745Z","category":"door_power","message":"Mất nguồn điện chính 12V"}
+{"time":"2026-12-02T20:45:45.660Z","category":"door_power","message":"Cửa 2 mở"}
+{"time":"2026-12-02T20:45:46.940Z","category":"door_power","message":"Cửa 2 mở"}
+{"time":"2026-12-02T20:46:05.361Z","category":"door_power","message":"Cửa 2 mở"}
+{"time":"2026-12-02T20:46:09.392Z","category":"door_power","message":"Cửa 2 mở"}
+{"time":"2026-12-02T20:46:15.288Z","category":"door_power","message":"Cửa 2 mở"}
+{"time":"2026-12-02T20:46:20.475Z","category":"door_power","message":"Cửa 2 mở"}
+{"time":"2026-12-02T20:46:52.933Z","category":"door_power","message":"Cửa 2 mở"}
+{"time":"2026-12-02T20:46:56.803Z","category":"door_power","message":"Cửa 2 mở"}
+{"time":"2026-12-02T20:50:02.990Z","category":"door_power","message":"Cửa 1 mở"}
+{"time":"2026-12-02T20:50:18.120Z","category":"door_power","message":"Cửa 2 mở"}
+{"time":"2026-12-02T20:50:28.985Z","category":"door_power","message":"Cửa 2 mở"}
+{"time":"2026-12-02T20:50:32.712Z","category":"door_power","message":"Cửa 2 mở"}
+{"time":"2026-12-02T20:50:33.957Z","category":"door_power","message":"Cửa 2 mở"}
+{"time":"2026-12-04T07:20:09.804Z","category":"temperature","message":"Nhiệt độ ngoài ngưỡng 10-14°C | Độ ẩm vượt ngưỡng 80%"}
+{"time":"2026-12-04T07:21:04.447Z","category":"temperature","message":"Telegram nhiệt độ: HIGH, giá trị 23.8"}
+{"time":"2026-12-04T07:21:04.499Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 85.9"}
+{"time":"2026-12-04T07:24:07.112Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 86.0"}
+{"time":"2026-12-04T07:24:07.152Z","category":"temperature","message":"Telegram nhiệt độ: HIGH, giá trị 22.9"}
+{"time":"2026-12-04T07:25:27.636Z","category":"door_power","message":"Cửa 1 mở"}
+{"time":"2026-12-04T07:25:32.692Z","category":"temperature","message":"Cảnh báo chênh lệch hai cảm biến: SHT31 = 22.75°C, DS18B20 = 24.00°C, chênh lệch = 1.25°C."}
+{"time":"2026-12-04T07:27:08.094Z","category":"temperature","message":"Telegram nhiệt độ: HIGH, giá trị 22.5"}
+{"time":"2026-12-04T07:27:08.144Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 85.9"}
+{"time":"2026-12-04T07:27:39.375Z","category":"temperature","message":"Chênh lệch hai cảm biến đã phục hồi: 0.98°C."}
+{"time":"2026-12-04T07:27:41.387Z","category":"temperature","message":"Cảnh báo chênh lệch hai cảm biến: SHT31 = 22.36°C, DS18B20 = 23.38°C, chênh lệch = 1.02°C."}
+{"time":"2026-12-04T07:27:47.419Z","category":"temperature","message":"Chênh lệch hai cảm biến đã phục hồi: 0.88°C."}
+{"time":"2026-12-04T07:30:09.151Z","category":"temperature","message":"Telegram nhiệt độ: HIGH, giá trị 21.9"}
+{"time":"2026-12-04T07:30:09.198Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 85.5"}
+{"time":"2026-12-04T07:33:11.961Z","category":"temperature","message":"Telegram nhiệt độ: HIGH, giá trị 21.7"}
+{"time":"2026-12-04T07:33:12.031Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 85.0"}
+{"time":"2026-12-04T07:36:12.903Z","category":"temperature","message":"Telegram nhiệt độ: HIGH, giá trị 21.5"}
+{"time":"2026-12-04T07:36:14.443Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 84.3"}
+{"time":"2026-12-04T07:39:13.874Z","category":"temperature","message":"Telegram nhiệt độ: HIGH, giá trị 21.4"}
+{"time":"2026-12-04T07:39:15.442Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 83.7"}
+{"time":"2026-12-04T07:42:14.899Z","category":"temperature","message":"Telegram nhiệt độ: HIGH, giá trị 21.3"}
+{"time":"2026-12-04T07:42:16.428Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 83.1"}
+{"time":"2026-12-04T07:45:15.825Z","category":"temperature","message":"Telegram nhiệt độ: HIGH, giá trị 21.2"}
+{"time":"2026-12-04T07:45:17.394Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 82.6"}
+{"time":"2026-12-04T07:48:16.835Z","category":"temperature","message":"Telegram nhiệt độ: HIGH, giá trị 21.1"}
+{"time":"2026-12-04T07:48:18.463Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 82.2"}
+{"time":"2026-12-04T07:51:17.920Z","category":"temperature","message":"Telegram nhiệt độ: HIGH, giá trị 21.1"}
+{"time":"2026-12-04T07:51:19.388Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 81.9"}
+{"time":"2026-12-04T07:54:18.781Z","category":"temperature","message":"Telegram nhiệt độ: HIGH, giá trị 21.0"}
+{"time":"2026-12-04T07:54:20.413Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 81.6"}
+{"time":"2026-12-04T07:57:19.812Z","category":"temperature","message":"Telegram nhiệt độ: HIGH, giá trị 21.0"}
+{"time":"2026-12-04T07:57:21.397Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 81.4"}
+{"time":"2026-12-04T08:00:20.804Z","category":"temperature","message":"Telegram nhiệt độ: HIGH, giá trị 20.9"}
+{"time":"2026-12-04T08:00:22.359Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 81.3"}
+{"time":"2026-12-04T08:11:29.500Z","category":"temperature","message":"Nhiệt độ ngoài ngưỡng 10-14°C | Độ ẩm vượt ngưỡng 80%"}
+{"time":"2026-12-04T08:12:00.704Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 81.1"}
+{"time":"2026-12-04T08:12:00.715Z","category":"temperature","message":"Telegram nhiệt độ: HIGH, giá trị 20.8"}
+{"time":"2026-12-04T08:15:03.503Z","category":"temperature","message":"Telegram nhiệt độ: HIGH, giá trị 20.8"}
+{"time":"2026-12-04T08:15:03.538Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 81.1"}
+{"time":"2026-12-04T08:18:04.452Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 81.0"}
+{"time":"2026-12-04T08:18:04.486Z","category":"temperature","message":"Telegram nhiệt độ: HIGH, giá trị 20.8"}
+{"time":"2026-12-04T08:20:46.729Z","category":"temperature","message":"Nhiệt độ ngoài ngưỡng 10-14°C | Độ ẩm vượt ngưỡng 80%"}
+{"time":"2026-12-04T08:21:17.729Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 81.1"}
+{"time":"2026-12-04T08:21:17.792Z","category":"temperature","message":"Telegram nhiệt độ: HIGH, giá trị 20.8"}
+{"time":"2026-12-04T08:23:54.447Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 81.1"}
+{"time":"2026-12-04T08:23:54.480Z","category":"temperature","message":"Telegram nhiệt độ: HIGH, giá trị 20.7"}
+{"time":"2026-12-04T08:26:57.307Z","category":"temperature","message":"Telegram nhiệt độ: HIGH, giá trị 20.7"}
+{"time":"2026-12-04T08:26:57.322Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 81.1"}
+{"time":"2026-12-04T08:33:28.674Z","category":"temperature","message":"Nhiệt độ ngoài ngưỡng 10-14°C | Độ ẩm vượt ngưỡng 80%"}
+{"time":"2026-12-04T08:33:59.826Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 81.2"}
+{"time":"2026-12-04T08:33:59.906Z","category":"temperature","message":"Telegram nhiệt độ: HIGH, giá trị 20.6"}
+{"time":"2026-12-04T08:34:27.393Z","category":"system","message":"Gián đoạn truyền thông MQTT: Không nhận được bản tin nhiệt độ mới"}
+{"time":"2026-12-04T08:34:28.468Z","category":"system","message":"Telegram: Đã gửi cảnh báo gián đoạn MQTT."}
+{"time":"2026-12-04T08:34:50.655Z","category":"system","message":"Truyền thông MQTT đã phục hồi. Thời lượng ghi nhận: 35.560 giây."}
+{"time":"2026-12-04T08:34:54.094Z","category":"system","message":"Telegram: Đã gửi thông báo phục hồi MQTT."}
+{"time":"2026-12-04T08:35:24.645Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 81.2"}
+{"time":"2026-12-04T08:35:24.688Z","category":"temperature","message":"Telegram nhiệt độ: HIGH, giá trị 20.6"}
+{"time":"2026-12-04T08:36:45.506Z","category":"system","message":"Gián đoạn truyền thông MQTT: Không nhận được bản tin nhiệt độ mới"}
+{"time":"2026-12-04T08:36:46.506Z","category":"system","message":"Truyền thông MQTT đã phục hồi. Thời lượng ghi nhận: 16.218 giây."}
+{"time":"2026-12-04T08:36:46.776Z","category":"system","message":"Telegram: Đã gửi cảnh báo gián đoạn MQTT."}
+{"time":"2026-12-04T08:36:48.043Z","category":"system","message":"Telegram: Đã gửi thông báo phục hồi MQTT."}
+{"time":"2026-12-04T08:37:36.259Z","category":"system","message":"Gián đoạn truyền thông MQTT: Không nhận được bản tin nhiệt độ mới"}
+{"time":"2026-12-04T08:38:08.534Z","category":"system","message":"Truyền thông MQTT đã phục hồi. Thời lượng ghi nhận: 44.354 giây."}
+{"time":"2026-12-04T08:38:10.032Z","category":"system","message":"Telegram: Đã gửi thông báo phục hồi MQTT."}
+{"time":"2026-12-04T08:38:39.338Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 81.2"}
+{"time":"2026-12-04T08:38:39.362Z","category":"temperature","message":"Telegram nhiệt độ: HIGH, giá trị 20.6"}
+{"time":"2026-12-04T08:40:39.938Z","category":"system","message":"Gián đoạn truyền thông MQTT: Không nhận được bản tin nhiệt độ mới"}
+{"time":"2026-12-04T08:40:40.795Z","category":"system","message":"Telegram: Đã gửi cảnh báo gián đoạn MQTT."}
+{"time":"2026-12-04T08:43:42.593Z","category":"system","message":"Telegram: Đã gửi cảnh báo gián đoạn MQTT."}
+{"time":"2026-12-04T08:46:44.126Z","category":"system","message":"Telegram: Đã gửi cảnh báo gián đoạn MQTT."}
+{"time":"2026-12-04T08:49:45.807Z","category":"system","message":"Telegram: Đã gửi cảnh báo gián đoạn MQTT."}
+{"time":"2026-12-04T08:52:47.343Z","category":"system","message":"Telegram: Đã gửi cảnh báo gián đoạn MQTT."}
+{"time":"2026-12-04T08:55:48.888Z","category":"system","message":"Telegram: Đã gửi cảnh báo gián đoạn MQTT."}
+{"time":"2026-12-04T08:58:50.530Z","category":"system","message":"Telegram: Đã gửi cảnh báo gián đoạn MQTT."}
+{"time":"2026-12-04T09:01:52.852Z","category":"system","message":"Telegram: Đã gửi cảnh báo gián đoạn MQTT."}
+{"time":"2026-12-04T09:04:54.064Z","category":"system","message":"Telegram: Đã gửi cảnh báo gián đoạn MQTT."}
+{"time":"2026-12-04T09:07:55.381Z","category":"system","message":"Telegram: Đã gửi cảnh báo gián đoạn MQTT."}
+{"time":"2026-12-04T09:10:56.718Z","category":"system","message":"Telegram: Đã gửi cảnh báo gián đoạn MQTT."}
+{"time":"2026-12-04T09:14:01.420Z","category":"system","message":"Telegram: Đã gửi cảnh báo gián đoạn MQTT."}
+{"time":"2026-12-04T09:17:02.471Z","category":"system","message":"Telegram: Đã gửi cảnh báo gián đoạn MQTT."}
+{"time":"2026-12-04T09:20:03.921Z","category":"system","message":"Telegram: Đã gửi cảnh báo gián đoạn MQTT."}
+{"time":"2026-12-04T09:23:05.405Z","category":"system","message":"Telegram: Đã gửi cảnh báo gián đoạn MQTT."}
+{"time":"2026-12-04T09:26:06.763Z","category":"system","message":"Telegram: Đã gửi cảnh báo gián đoạn MQTT."}
+{"time":"2026-12-04T09:29:08.140Z","category":"system","message":"Telegram: Đã gửi cảnh báo gián đoạn MQTT."}
+{"time":"2026-12-04T09:32:09.733Z","category":"system","message":"Telegram: Đã gửi cảnh báo gián đoạn MQTT."}
+{"time":"2026-12-04T09:35:11.150Z","category":"system","message":"Telegram: Đã gửi cảnh báo gián đoạn MQTT."}
+{"time":"2026-12-04T09:38:12.335Z","category":"system","message":"Telegram: Đã gửi cảnh báo gián đoạn MQTT."}
+{"time":"2026-12-04T09:41:13.750Z","category":"system","message":"Telegram: Đã gửi cảnh báo gián đoạn MQTT."}
+{"time":"2026-12-04T09:44:15.108Z","category":"system","message":"Telegram: Đã gửi cảnh báo gián đoạn MQTT."}
+{"time":"2026-12-04T09:47:16.592Z","category":"system","message":"Telegram: Đã gửi cảnh báo gián đoạn MQTT."}
+{"time":"2026-12-04T09:50:17.963Z","category":"system","message":"Telegram: Đã gửi cảnh báo gián đoạn MQTT."}
+{"time":"2026-12-04T09:53:19.439Z","category":"system","message":"Telegram: Đã gửi cảnh báo gián đoạn MQTT."}
+{"time":"2026-12-04T09:56:20.968Z","category":"system","message":"Telegram: Đã gửi cảnh báo gián đoạn MQTT."}
+{"time":"2026-12-04T09:59:22.494Z","category":"system","message":"Telegram: Đã gửi cảnh báo gián đoạn MQTT."}
+{"time":"2026-12-04T10:02:24.136Z","category":"system","message":"Telegram: Đã gửi cảnh báo gián đoạn MQTT."}
+{"time":"2026-12-04T10:05:25.460Z","category":"system","message":"Telegram: Đã gửi cảnh báo gián đoạn MQTT."}
+{"time":"2026-12-04T10:09:27.502Z","category":"system","message":"Telegram: Đã gửi cảnh báo gián đoạn MQTT."}
+{"time":"2026-12-04T10:12:29.145Z","category":"system","message":"Telegram: Đã gửi cảnh báo gián đoạn MQTT."}
+{"time":"2026-12-04T10:15:30.684Z","category":"system","message":"Telegram: Đã gửi cảnh báo gián đoạn MQTT."}
+{"time":"2026-12-04T10:18:32.541Z","category":"system","message":"Telegram: Đã gửi cảnh báo gián đoạn MQTT."}
+{"time":"2026-12-04T10:39:38.327Z","category":"temperature","message":"Nhiệt độ ngoài ngưỡng 10-14°C | Độ ẩm vượt ngưỡng 80%"}
+{"time":"2026-12-04T10:40:09.534Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 91.2"}
+{"time":"2026-12-04T10:40:09.561Z","category":"temperature","message":"Telegram nhiệt độ: HIGH, giá trị 21.6"}
+{"time":"2026-12-04T10:43:10.459Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 90.8"}
+{"time":"2026-12-04T10:43:12.001Z","category":"temperature","message":"Telegram nhiệt độ: HIGH, giá trị 21.3"}
+{"time":"2026-12-04T10:46:11.500Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 90.3"}
+{"time":"2026-12-04T10:46:13.080Z","category":"temperature","message":"Telegram nhiệt độ: HIGH, giá trị 21.1"}
+{"time":"2026-12-04T10:49:12.595Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 89.9"}
+{"time":"2026-12-04T10:49:14.123Z","category":"temperature","message":"Telegram nhiệt độ: HIGH, giá trị 20.9"}
+{"time":"2026-12-04T10:51:16.422Z","category":"temperature","message":"Nhiệt độ ngoài ngưỡng 10-14°C | Độ ẩm vượt ngưỡng 80%"}
+{"time":"2026-12-04T10:51:47.603Z","category":"temperature","message":"Telegram nhiệt độ: HIGH, giá trị 20.8"}
+{"time":"2026-12-04T10:51:47.634Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 89.4"}
+{"time":"2026-12-04T10:52:50.990Z","category":"temperature","message":"Nhiệt độ ngoài ngưỡng 10-14°C | Độ ẩm vượt ngưỡng 80%"}
+{"time":"2026-12-04T10:53:22.305Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 89.1"}
+{"time":"2026-12-04T10:53:22.340Z","category":"temperature","message":"Telegram nhiệt độ: HIGH, giá trị 20.9"}
+{"time":"2026-12-04T10:56:25.259Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 88.6"}
+{"time":"2026-12-04T10:56:25.300Z","category":"temperature","message":"Telegram nhiệt độ: HIGH, giá trị 20.8"}
+{"time":"2026-12-04T10:59:26.291Z","category":"temperature","message":"Telegram nhiệt độ: HIGH, giá trị 20.7"}
+{"time":"2026-12-04T10:59:26.296Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 88.0"}
+{"time":"2026-12-04T11:02:38.472Z","category":"temperature","message":"Nhiệt độ ngoài ngưỡng 10-14°C | Độ ẩm vượt ngưỡng 80%"}
+{"time":"2026-12-04T11:03:09.743Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 87.3"}
+{"time":"2026-12-04T11:03:09.791Z","category":"temperature","message":"Telegram nhiệt độ: HIGH, giá trị 20.6"}
+{"time":"2026-12-04T11:04:30.636Z","category":"door_power","message":"Mất nguồn điện chính 12V."}
+{"time":"2026-12-04T11:04:31.574Z","category":"door_power","message":"Telegram: Đã gửi cảnh báo mất nguồn chính."}
+{"time":"2026-12-04T11:04:56.919Z","category":"door_power","message":"Nguồn chính đã phục hồi."}
+{"time":"2026-12-04T11:04:57.925Z","category":"door_power","message":"Telegram: Đã gửi thông báo phục hồi nguồn chính."}
+{"time":"2026-12-04T11:05:36.393Z","category":"door_power","message":"Mất nguồn điện chính 12V."}
+{"time":"2026-12-04T11:05:37.312Z","category":"door_power","message":"Telegram: Đã gửi cảnh báo mất nguồn chính."}
+{"time":"2026-12-04T11:06:10.598Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 86.7"}
+{"time":"2026-12-04T11:06:12.189Z","category":"temperature","message":"Telegram nhiệt độ: HIGH, giá trị 20.6"}
+{"time":"2026-12-04T11:06:18.889Z","category":"door_power","message":"Nguồn chính đã phục hồi."}
+{"time":"2026-12-04T11:06:19.890Z","category":"door_power","message":"Telegram: Đã gửi thông báo phục hồi nguồn chính."}
+{"time":"2026-12-04T11:09:11.718Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 86.2"}
+{"time":"2026-12-04T11:09:13.269Z","category":"temperature","message":"Telegram nhiệt độ: HIGH, giá trị 20.6"}
+{"time":"2026-12-04T11:12:12.781Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 85.7"}
+{"time":"2026-12-04T11:12:14.374Z","category":"temperature","message":"Telegram nhiệt độ: HIGH, giá trị 20.6"}
+{"time":"2026-12-04T11:15:14.436Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 85.2"}
+{"time":"2026-12-04T11:15:16.970Z","category":"temperature","message":"Telegram nhiệt độ: HIGH, giá trị 20.5"}
+{"time":"2026-12-04T11:18:16.973Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 84.8"}
+{"time":"2026-12-04T11:18:18.497Z","category":"temperature","message":"Telegram nhiệt độ: HIGH, giá trị 20.5"}
+{"time":"2026-12-04T11:21:22.049Z","category":"system","message":"Gián đoạn truyền thông MQTT: Không nhận được bản tin nhiệt độ mới"}
+{"time":"2026-12-04T11:21:23.050Z","category":"system","message":"Truyền thông MQTT đã phục hồi. Thời lượng ghi nhận: 15.040 giây."}
+{"time":"2026-12-04T11:21:23.267Z","category":"system","message":"Telegram: Đã gửi cảnh báo gián đoạn MQTT."}
+{"time":"2026-12-04T11:21:24.490Z","category":"system","message":"Telegram: Đã gửi thông báo phục hồi MQTT."}
+{"time":"2026-12-04T11:21:54.349Z","category":"temperature","message":"Telegram nhiệt độ: HIGH, giá trị 20.5"}
+{"time":"2026-12-04T11:21:54.471Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 84.3"}
+{"time":"2026-12-04T11:24:55.350Z","category":"temperature","message":"Telegram nhiệt độ: HIGH, giá trị 20.5"}
+{"time":"2026-12-04T11:24:55.387Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 83.9"}
+{"time":"2026-12-04T11:27:56.461Z","category":"temperature","message":"Telegram nhiệt độ: HIGH, giá trị 20.5"}
+{"time":"2026-12-04T11:27:56.504Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 83.5"}
+{"time":"2026-12-04T11:30:57.573Z","category":"temperature","message":"Telegram nhiệt độ: HIGH, giá trị 20.5"}
+{"time":"2026-12-04T11:30:57.618Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 83.3"}
+{"time":"2026-12-04T11:37:29.192Z","category":"temperature","message":"Nhiệt độ ngoài ngưỡng 10-14°C | Độ ẩm vượt ngưỡng 80%"}
+{"time":"2026-12-04T11:38:00.478Z","category":"temperature","message":"Telegram nhiệt độ: HIGH, giá trị 20.6"}
+{"time":"2026-12-04T11:38:00.499Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 82.7"}
+{"time":"2026-12-04T11:41:01.416Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 82.5"}
+{"time":"2026-12-04T11:41:01.450Z","category":"temperature","message":"Telegram nhiệt độ: HIGH, giá trị 20.6"}
+{"time":"2026-12-04T11:44:02.834Z","category":"temperature","message":"Telegram nhiệt độ: HIGH, giá trị 20.7"}
+{"time":"2026-12-04T11:44:02.843Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 82.4"}
+{"time":"2026-12-04T11:47:24.912Z","category":"temperature","message":"Nhiệt độ ngoài ngưỡng 10-14°C | Độ ẩm vượt ngưỡng 80%"}
+{"time":"2026-12-04T11:47:56.174Z","category":"temperature","message":"Telegram nhiệt độ: HIGH, giá trị 20.8"}
+{"time":"2026-12-04T11:47:56.195Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 82.3"}
+{"time":"2026-12-04T11:50:57.125Z","category":"temperature","message":"Telegram nhiệt độ: HIGH, giá trị 20.7"}
+{"time":"2026-12-04T11:50:57.172Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 82.2"}
+{"time":"2026-12-04T11:53:23.180Z","category":"temperature","message":"Nhiệt độ ngoài ngưỡng 10-14°C | Độ ẩm vượt ngưỡng 80%"}
+{"time":"2026-12-04T11:53:54.302Z","category":"temperature","message":"Telegram nhiệt độ: HIGH, giá trị 20.8"}
+{"time":"2026-12-04T11:53:54.335Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 82.2"}
+{"time":"2026-12-04T11:56:55.359Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 82.2"}
+{"time":"2026-12-04T11:56:55.424Z","category":"temperature","message":"Telegram nhiệt độ: HIGH, giá trị 20.8"}
+{"time":"2026-12-04T11:59:56.339Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 82.1"}
+{"time":"2026-12-04T11:59:56.380Z","category":"temperature","message":"Telegram nhiệt độ: HIGH, giá trị 20.8"}
+{"time":"2026-12-04T12:02:57.549Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 82.0"}
+{"time":"2026-12-04T12:02:58.721Z","category":"temperature","message":"Telegram nhiệt độ: HIGH, giá trị 20.8"}
+{"time":"2026-12-04T12:04:15.064Z","category":"temperature","message":"Nhiệt độ ngoài ngưỡng 10-14°C | Độ ẩm vượt ngưỡng 80%"}
+{"time":"2026-12-04T12:04:46.210Z","category":"temperature","message":"Telegram nhiệt độ: HIGH, giá trị 20.8"}
+{"time":"2026-12-04T12:04:46.246Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 82.0"}
+{"time":"2026-12-04T12:07:47.256Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 82.0"}
+{"time":"2026-12-04T12:07:47.298Z","category":"temperature","message":"Telegram nhiệt độ: HIGH, giá trị 20.9"}
+{"time":"2026-12-04T12:11:51.411Z","category":"temperature","message":"Telegram nhiệt độ: HIGH, giá trị 20.9"}
+{"time":"2026-12-04T12:11:51.855Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 82.0"}
+{"time":"2026-12-04T12:16:11.625Z","category":"temperature","message":"Nhiệt độ ngoài ngưỡng 10-14°C | Độ ẩm vượt ngưỡng 80%"}
+{"time":"2026-12-04T12:17:43.284Z","category":"temperature","message":"Telegram nhiệt độ: HIGH, giá trị 21.0"}
+{"time":"2026-12-04T12:17:46.065Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 82.0"}
+{"time":"2026-12-04T12:20:46.621Z","category":"temperature","message":"Telegram nhiệt độ: HIGH, giá trị 21.0"}
+{"time":"2026-12-04T12:20:48.809Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 82.1"}
+{"time":"2026-12-04T12:22:12.724Z","category":"system","message":"Gián đoạn truyền thông MQTT: Không nhận được bản tin nhiệt độ mới"}
+{"time":"2026-12-04T12:22:15.557Z","category":"system","message":"Telegram: Đã gửi cảnh báo gián đoạn MQTT."}
+{"time":"2026-12-04T12:25:18.702Z","category":"system","message":"Telegram: Đã gửi cảnh báo gián đoạn MQTT."}
+{"time":"2026-12-04T12:28:19.786Z","category":"system","message":"Telegram: Đã gửi cảnh báo gián đoạn MQTT."}
+{"time":"2026-12-04T12:31:21.246Z","category":"system","message":"Telegram: Đã gửi cảnh báo gián đoạn MQTT."}
+{"time":"2026-12-04T19:51:35.542Z","category":"temperature","message":"Nhiệt độ ngoài ngưỡng 10-14°C | Độ ẩm vượt ngưỡng 80%"}
+{"time":"2026-12-04T19:52:07.435Z","category":"temperature","message":"Telegram nhiệt độ: HIGH, giá trị 23.3"}
+{"time":"2026-12-04T19:52:08.131Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 91.9"}
+{"time":"2026-12-04T19:55:09.236Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 91.6"}
+{"time":"2026-12-04T19:55:09.269Z","category":"temperature","message":"Telegram nhiệt độ: HIGH, giá trị 22.5"}
+{"time":"2026-12-04T19:56:56.363Z","category":"door_power","message":"Cửa 2 mở"}
+{"time":"2026-12-04T19:57:25.057Z","category":"door_power","message":"Cửa 2 mở"}
+{"time":"2026-12-04T19:57:43.302Z","category":"door_power","message":"Cửa 1 mở"}
+{"time":"2026-12-04T19:57:52.172Z","category":"door_power","message":"Cửa 2 mở"}
+{"time":"2026-12-04T19:57:53.970Z","category":"door_power","message":"Cửa 2 mở"}
+{"time":"2026-12-04T19:58:10.676Z","category":"temperature","message":"Telegram nhiệt độ: HIGH, giá trị 21.3"}
+{"time":"2026-12-04T19:58:10.717Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 91.0"}
+{"time":"2026-12-04T19:58:17.826Z","category":"door_power","message":"Cửa 1 mở"}
+{"time":"2026-12-04T19:58:33.295Z","category":"door_power","message":"Cửa 1 mở"}
+{"time":"2026-12-04T19:58:50.742Z","category":"door_power","message":"Cửa 2 mở"}
+{"time":"2026-12-04T19:58:52.199Z","category":"door_power","message":"Cửa 2 mở"}
+{"time":"2026-12-04T19:58:54.795Z","category":"door_power","message":"Cửa 2 mở"}
+{"time":"2026-12-04T19:59:36.471Z","category":"temperature","message":"Cảnh báo chênh lệch hai cảm biến: SHT31 = 18.92°C, DS18B20 = 20.00°C, chênh lệch = 1.08°C."}
+{"time":"2026-12-04T20:00:20.724Z","category":"system","message":"Gián đoạn truyền thông MQTT: Không nhận được bản tin nhiệt độ mới"}
+{"time":"2026-12-04T20:00:21.763Z","category":"system","message":"Telegram: Đã gửi cảnh báo gián đoạn MQTT."}
+{"time":"2026-12-04T20:01:23.477Z","category":"system","message":"Truyền thông MQTT đã phục hồi. Thời lượng ghi nhận: 74.590 giây."}
+{"time":"2026-12-04T20:01:24.325Z","category":"system","message":"Telegram: Đã gửi thông báo phục hồi MQTT."}
+{"time":"2026-12-04T20:01:26.320Z","category":"temperature","message":"Chênh lệch hai cảm biến đã phục hồi: 0.99°C."}
+{"time":"2026-12-04T20:01:55.194Z","category":"temperature","message":"Telegram nhiệt độ: HIGH, giá trị 16.6"}
+{"time":"2026-12-04T20:01:55.316Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 90.2"}
+{"time":"2026-12-04T20:02:34.329Z","category":"temperature","message":"Cảnh báo chênh lệch hai cảm biến: SHT31 = 15.86°C, DS18B20 = 16.88°C, chênh lệch = 1.02°C."}
+{"time":"2026-12-04T20:02:36.335Z","category":"temperature","message":"Chênh lệch hai cảm biến đã phục hồi: 0.92°C."}
+{"time":"2026-12-04T20:02:40.329Z","category":"temperature","message":"Cảnh báo chênh lệch hai cảm biến: SHT31 = 15.74°C, DS18B20 = 16.75°C, chênh lệch = 1.01°C."}
+{"time":"2026-12-04T20:02:44.329Z","category":"temperature","message":"Chênh lệch hai cảm biến đã phục hồi: 0.96°C."}
+{"time":"2026-12-04T20:02:50.329Z","category":"temperature","message":"Cảnh báo chênh lệch hai cảm biến: SHT31 = 15.61°C, DS18B20 = 16.63°C, chênh lệch = 1.02°C."}
+{"time":"2026-12-04T20:02:52.329Z","category":"temperature","message":"Chênh lệch hai cảm biến đã phục hồi: 0.95°C."}
+{"time":"2026-12-04T20:02:56.329Z","category":"temperature","message":"Cảnh báo chênh lệch hai cảm biến: SHT31 = 15.48°C, DS18B20 = 16.50°C, chênh lệch = 1.02°C."}
+{"time":"2026-12-04T20:03:02.330Z","category":"temperature","message":"Chênh lệch hai cảm biến đã phục hồi: 0.96°C."}
+{"time":"2026-12-04T20:03:04.329Z","category":"temperature","message":"Cảnh báo chênh lệch hai cảm biến: SHT31 = 15.36°C, DS18B20 = 16.38°C, chênh lệch = 1.02°C."}
+{"time":"2026-12-04T20:03:10.331Z","category":"temperature","message":"Chênh lệch hai cảm biến đã phục hồi: 0.94°C."}
+{"time":"2026-12-04T20:03:14.330Z","category":"temperature","message":"Cảnh báo chênh lệch hai cảm biến: SHT31 = 15.23°C, DS18B20 = 16.25°C, chênh lệch = 1.02°C."}
+{"time":"2026-12-04T20:03:16.330Z","category":"temperature","message":"Chênh lệch hai cảm biến đã phục hồi: 0.93°C."}
+{"time":"2026-12-04T20:03:20.329Z","category":"temperature","message":"Cảnh báo chênh lệch hai cảm biến: SHT31 = 15.12°C, DS18B20 = 16.13°C, chênh lệch = 1.01°C."}
+{"time":"2026-12-04T20:03:26.350Z","category":"temperature","message":"Chênh lệch hai cảm biến đã phục hồi: 0.95°C."}
+{"time":"2026-12-04T20:03:32.380Z","category":"temperature","message":"Cảnh báo chênh lệch hai cảm biến: SHT31 = 14.98°C, DS18B20 = 16.00°C, chênh lệch = 1.02°C."}
+{"time":"2026-12-04T20:03:34.391Z","category":"temperature","message":"Chênh lệch hai cảm biến đã phục hồi: 0.91°C."}
+{"time":"2026-12-04T20:03:40.419Z","category":"temperature","message":"Cảnh báo chênh lệch hai cảm biến: SHT31 = 14.86°C, DS18B20 = 15.88°C, chênh lệch = 1.02°C."}
+{"time":"2026-12-04T20:03:44.445Z","category":"temperature","message":"Chênh lệch hai cảm biến đã phục hồi: 0.94°C."}
+{"time":"2026-12-04T20:03:58.501Z","category":"temperature","message":"Cảnh báo chênh lệch hai cảm biến: SHT31 = 14.62°C, DS18B20 = 15.63°C, chênh lệch = 1.01°C."}
+{"time":"2026-12-04T20:04:02.519Z","category":"temperature","message":"Chênh lệch hai cảm biến đã phục hồi: 0.90°C."}
+{"time":"2026-12-04T20:04:57.644Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 89.5"}
+{"time":"2026-12-04T20:04:59.443Z","category":"temperature","message":"Telegram nhiệt độ: HIGH, giá trị 14.1"}
+{"time":"2026-12-04T20:05:10.841Z","category":"temperature","message":"Độ ẩm vượt ngưỡng 80%"}
+{"time":"2026-12-04T20:06:45.008Z","category":"door_power","message":"Cửa 1 mở"}
+{"time":"2026-12-04T20:06:51.363Z","category":"temperature","message":"Nhiệt độ ngoài ngưỡng 10-14°C | Độ ẩm vượt ngưỡng 80%"}
+{"time":"2026-12-04T20:06:58.402Z","category":"door_power","message":"Cửa 1 mở"}
+{"time":"2026-12-04T20:06:59.290Z","category":"door_power","message":"Cửa 1 mở"}
+{"time":"2026-12-04T20:07:22.394Z","category":"temperature","message":"Telegram nhiệt độ: HIGH, giá trị 14.3"}
+{"time":"2026-12-04T20:07:43.617Z","category":"temperature","message":"Độ ẩm vượt ngưỡng 80%"}
+{"time":"2026-12-04T20:07:58.694Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 89.1"}
+{"time":"2026-12-04T20:11:01.440Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 88.5"}
+{"time":"2026-12-04T20:14:03.043Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 88.0"}
+{"time":"2026-12-04T20:17:04.639Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 87.6"}
+{"time":"2026-12-04T20:20:09.561Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 87.2"}
+{"time":"2026-12-04T20:23:11.660Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 86.9"}
+{"time":"2026-12-04T20:25:15.826Z","category":"temperature","message":"Cảnh báo chênh lệch hai cảm biến: SHT31 = 13.13°C, DS18B20 = 15.88°C, chênh lệch = 2.74°C."}
+{"time":"2026-12-04T20:25:19.863Z","category":"temperature","message":"Nhiệt độ ngoài ngưỡng 10-14°C | Độ ẩm vượt ngưỡng 80%"}
+{"time":"2026-12-04T20:25:20.463Z","category":"door_power","message":"Cửa 1 mở"}
+{"time":"2026-12-04T20:25:27.936Z","category":"temperature","message":"Độ ẩm vượt ngưỡng 80%"}
+{"time":"2026-12-04T20:26:13.173Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 86.6"}
+{"time":"2026-12-04T20:28:43.599Z","category":"temperature","message":"Chênh lệch hai cảm biến đã phục hồi: 0.97°C."}
+{"time":"2026-12-04T20:29:15.010Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 86.3"}
+{"time":"2026-12-04T20:32:16.055Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 86.1"}
+{"time":"2026-12-04T20:35:17.185Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 85.8"}
+{"time":"2026-12-04T20:38:18.644Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 85.7"}
+{"time":"2026-12-04T20:41:20.093Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 85.5"}
+{"time":"2026-12-04T20:43:04.902Z","category":"door_power","message":"Cửa 1 mở"}
+{"time":"2026-12-04T20:43:06.293Z","category":"door_power","message":"Cửa 1 mở"}
+{"time":"2026-12-04T20:44:21.389Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 85.4"}
+{"time":"2026-12-04T20:47:22.842Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 85.2"}
+{"time":"2026-12-04T20:50:24.275Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 85.1"}
+{"time":"2026-12-04T20:53:25.334Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 85.0"}
+{"time":"2026-12-04T20:56:26.845Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 84.8"}
+{"time":"2026-12-04T20:59:28.228Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 84.8"}
+{"time":"2026-12-04T21:01:50.959Z","category":"door_power","message":"Mất nguồn điện chính 12V."}
+{"time":"2026-12-04T21:01:51.835Z","category":"door_power","message":"Telegram: Đã gửi cảnh báo mất nguồn chính."}
+{"time":"2026-12-04T21:02:29.581Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 84.7"}
+{"time":"2026-12-04T21:02:51.603Z","category":"door_power","message":"Nguồn chính đã phục hồi."}
+{"time":"2026-12-04T21:02:52.689Z","category":"door_power","message":"Telegram: Đã gửi thông báo phục hồi nguồn chính."}
+{"time":"2026-12-04T21:05:30.894Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 84.5"}
+{"time":"2026-12-04T21:06:14.584Z","category":"system","message":"Gián đoạn truyền thông MQTT: Không nhận được bản tin nhiệt độ mới"}
+{"time":"2026-12-04T21:06:26.526Z","category":"system","message":"Truyền thông MQTT đã phục hồi. Thời lượng ghi nhận: 24.368 giây."}
+{"time":"2026-12-04T21:06:27.508Z","category":"system","message":"Telegram: Đã gửi cảnh báo gián đoạn MQTT."}
+{"time":"2026-12-04T21:06:28.023Z","category":"system","message":"Telegram: Đã gửi thông báo phục hồi MQTT."}
+{"time":"2026-12-04T21:06:55.416Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 84.5"}
+{"time":"2026-12-04T21:09:56.757Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 84.4"}
+{"time":"2026-12-04T21:12:58.042Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 84.3"}
+{"time":"2026-12-04T21:14:52.399Z","category":"system","message":"Gián đoạn truyền thông MQTT: Không nhận được bản tin nhiệt độ mới"}
+{"time":"2026-12-04T21:14:53.250Z","category":"system","message":"Telegram: Đã gửi cảnh báo gián đoạn MQTT."}
+{"time":"2026-12-04T21:16:47.752Z","category":"system","message":"Truyền thông MQTT đã phục hồi. Thời lượng ghi nhận: 127.414 giây."}
+{"time":"2026-12-04T21:16:48.744Z","category":"system","message":"Telegram: Đã gửi thông báo phục hồi MQTT."}
+{"time":"2026-12-04T21:17:18.274Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 84.2"}
+{"time":"2026-12-04T21:19:18.068Z","category":"system","message":"Gián đoạn truyền thông MQTT: Không nhận được bản tin nhiệt độ mới"}
+{"time":"2026-12-04T21:19:19.088Z","category":"system","message":"Truyền thông MQTT đã phục hồi. Thời lượng ghi nhận: 16.132 giây."}
+{"time":"2026-12-04T21:19:19.414Z","category":"system","message":"Telegram: Đã gửi cảnh báo gián đoạn MQTT."}
+{"time":"2026-12-04T21:19:20.522Z","category":"system","message":"Telegram: Đã gửi thông báo phục hồi MQTT."}
+{"time":"2026-12-04T21:19:49.266Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 84.1"}
+{"time":"2026-12-04T21:22:50.601Z","category":"temperature","message":"Telegram độ ẩm: HIGH, giá trị 84.1"}
+{"time":"2026-12-04T21:25:44.799Z","category":"system","message":"Gián đoạn truyền thông MQTT: Không nhận được bản tin nhiệt độ mới"}
+{"time":"2026-12-04T21:25:45.748Z","category":"system","message":"Telegram: Đã gửi cảnh báo gián đoạn MQTT."}

@@ -1,0 +1,4 @@
+{"startTime":"2026-11-25T10:16:37.452Z","endTime":"2026-11-25T10:16:40.167Z","durationSeconds":2.715,"observedSeconds":2.715,"interrupted":false,"result":"POWER_RESTORED"}
+{"startTime":"2026-11-26T03:58:07.085Z","endTime":"2026-11-26T03:58:14.664Z","durationSeconds":7.578999999999999,"observedSeconds":7.578999999999999,"interrupted":false,"result":"POWER_RESTORED"}
+{"startTime":"2026-11-26T03:58:36.475Z","endTime":"2026-11-26T03:59:02.388Z","durationSeconds":25.913000000000004,"observedSeconds":25.913000000000004,"interrupted":false,"result":"POWER_RESTORED"}
+{"startTime":"2026-12-01T14:19:30.181Z","endTime":"2026-12-01T14:19:33.881Z","durationSeconds":3.7,"observedSeconds":3.7,"interrupted":false,"result":"POWER_RESTORED"}
